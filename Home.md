@@ -6,6 +6,6 @@ ___
 Hier findest du alle wichtigen Information zur senseBox:home und senseBox:edu.
 
 
-1. <a href="https://github.com/mariopesch/senseBox_wiki/wiki/00a_Die_senseBox_edu">senseBox:edu</a>
-1. <a href="https://github.com/sensebox/OER/tree/master/senseBox_home">senseBox:home</a>
+1. <a href="https://github.com/sensebox/oer/wiki/00a_Die_senseBox_edu">senseBox:edu</a>
+1. <a href="https://github.com/sensebox/oer/wiki/sensebox_home">senseBox:home</a>
 
