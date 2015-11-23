@@ -8,7 +8,7 @@ Hier findest du alle wichtigen Information zur senseBox:home, senseBox:edu und z
 
 1. [senseBox:edu](https://github.com/sensebox/oer/wiki/00a_Die_senseBox_edu)
 1. [senseBox:home](https://github.com/sensebox/oer/wiki/sensebox_home)
-1. [OpenSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
+1. [openSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
 
 In unserer [Download Section](https://github.com/sensebox/oer/wiki/Downloads) findest du alle weiteren Dateien, wie Libraries und Datenblätter, zu den verschiedenen senseBoxen.
 
