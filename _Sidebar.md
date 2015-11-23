@@ -19,6 +19,7 @@
 
 ####[Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
+####[Troubleshooting](https://github.com/sensebox/oer/wiki/Troubleshooting)
 
 
 
