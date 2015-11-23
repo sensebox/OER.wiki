@@ -6,8 +6,8 @@
 * [Station 2:](https://github.com/sensebox/oer/wiki/02_Messung_digitaler_Signale) Auslesen digitaler Signale
 * [Station 3:](https://github.com/sensebox/oer/wiki/03_Auswerten_analoger_Signale) Auswerten analoger Signale
 * [Station 4:](https://github.com/sensebox/oer/wiki/04_Distanzmessung) Distanzmessung
-* [Station 5:](https://github.com/sensebox/oer/05_Der_serielle_Datenbus_und_die_Verwendung_von_Software_Bilbiotheken) Der serielle Datenbus und die Verwendung von Software Bibliotheken
-* [Station 6:](https://github.com/sensebox/oer/06_Experimente_mit_Licht) Experimente mit Licht
+* [Station 5:](https://github.com/sensebox/oer/wiki/05_Der_serielle_Datenbus_und_die_Verwendung_von_Software_Bilbiotheken) Der serielle Datenbus und die Verwendung von Software Bibliotheken
+* [Station 6:](https://github.com/sensebox/oer/wiki/06_Experimente_mit_Licht) Experimente mit Licht
 * [Station 7:](https://github.com/sensebox/oer/wiki/07_Speichern_auf_SD-Karte_mit_Zeitstempel) Speichern auf SD-Karte
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
