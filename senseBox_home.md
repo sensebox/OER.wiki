@@ -8,7 +8,7 @@ senseBox Home -- Bauanleitung
 > - Elektronik sollte umweltfreundlich entsorgt werden und bei Sammelstellen abgegeben werden.
 
 ---
-###0. Inhalt der SenseBox
+### Inhalt der SenseBox
 Bevor es los geht, solltet ihr unbedingt überprüfen, 0b alle Bauteile vorhanden sind. Unterhalb findet ihr dazu eine Inventarliste.
 
 <image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/01_contents.png"/>
@@ -34,3 +34,4 @@ Bevor es los geht, solltet ihr unbedingt überprüfen, 0b alle Bauteile vorhande
 
 **D. Netzteil für den Stomanschluss**
 
+weiter gehts [hier] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
