@@ -1,0 +1,1 @@
+Die Dokumente sind als Open Educational Ressources (OER) unter der Creative Commons 4.0 CC-BY-SA Lizenz veröffentlicht.
