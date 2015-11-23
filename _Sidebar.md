@@ -17,7 +17,7 @@
 ####[OpenSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
 * [Einbinden eines eigenen Sensors](https://github.com/sensebox/oer/wiki/OSeMCustomSensor)
 
-####[Downloads](https://github.com/sensebox/oer/wiki/downloads)
+####[Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
 
 
