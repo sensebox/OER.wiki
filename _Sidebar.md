@@ -12,6 +12,8 @@
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
 
+####[OpenSenseMap](https://github.com/sensebox/oer/wiki/OSeMCustomSensor)
+
 
 
 
