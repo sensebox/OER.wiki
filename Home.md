@@ -3,9 +3,11 @@
 
 # Willkommen im senseBox:wiki
 ___
-Hier findest du alle wichtigen Information zur senseBox:home und senseBox:edu.
+Hier findest du alle wichtigen Information zur senseBox:home, senseBox:edu und zur OpenSenseMap.
 
 
 1. <a href="https://github.com/sensebox/oer/wiki/00a_Die_senseBox_edu">senseBox:edu</a>
 1. <a href="https://github.com/sensebox/oer/wiki/sensebox_home">senseBox:home</a>
+1. <a href="https://github.com/sensebox/oer/wiki/opensensemap">OpenSenseMap</a>
+
 
