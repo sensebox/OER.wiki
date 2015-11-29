@@ -2,7 +2,7 @@
 Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
 ####1.1 Sensoren Anschließen
 In Fach B der SenseBox befinden sich die vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
-![Connection](https://github.com/sensebox/OER/blob/master/senseBox_home/images/02_connection.png)
+![Connection](https://github.com/sensebox/OER/wiki/images_home/02_connection.png)
 
 Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
 
