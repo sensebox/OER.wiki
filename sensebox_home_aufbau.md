@@ -32,9 +32,9 @@ Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher
 Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei.
 
 ####2.2 Arduino Erweiterungen installieren
-Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Dateien herunter, indem ihr rechts auf der Seite auf „Download ZIP“ klickt:
+Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter 
 
-[github.com/sensebox/home](https://github.com/sensebox/home)
+[Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
 <image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/05_git-dl.png"/>
 
