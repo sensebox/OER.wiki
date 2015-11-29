@@ -26,7 +26,7 @@ Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikroco
 
 Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher werdet ihr vor dem Download nach einer Spende gefragt, das könnt ihr überspringen indem ihr auf „Just Download“ klickt.
 
-![Arduino_donate](https://github.com/sensebox/OER/wiki/images_home/images/04_donate.png)
+![Arduino_donate](https://github.com/sensebox/OER/wiki/images_home/04_donate.png)
 
 Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei.
 
