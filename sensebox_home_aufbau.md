@@ -22,11 +22,11 @@ Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikroco
 
 [www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/03_arduino-dl.png"/>
+![Arduino_DL](https://github.com/sensebox/OER/wiki/images_home/03_arduino-dl.png)
 
 Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher werdet ihr vor dem Download nach einer Spende gefragt, das könnt ihr überspringen indem ihr auf „Just Download“ klickt.
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/04_donate.png"/>
+![Arduino_donate](https://github.com/sensebox/OER/wiki/images_home/images/04_donate.png)
 
 Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei.
 
@@ -35,29 +35,27 @@ Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar E
 
 [Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/05_git-dl.png"/>
+Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem Verzeichnis in den Arduino Ordner. Wenn ihr gefragt werdet ob bestehende Dateien ersetz werden sollen, folgt den Anweisungen unten auf der Seite.
 
-Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem „home-master“ Verzeichnis in der „home-master.zip“ Datei in den Arduino Ordner. Wenn ihr gefragt werdet ob bestehende Dateien ersetz werden sollen, folgt den Anweisungen unten auf der Seite.
-
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/06_copy.png"/>
+![Copy](https://github.com/sensebox/OER/wiki/images_home/06_copy.png)
 
 Setzt im folgenden Dialogfeld den Haken unten und bestätigt mit „Ja“. Daraufhin öffnet sich ein neues Fenster, in dem ihr wieder den Haken setzt, und „Kopieren und ersetzen“ auswählt.
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/07_replace.png"/>
+![Replace](https://github.com/sensebox/OER/wiki/images_home/07_replace.png)
 
 ####2.3 Treiber Installieren
 Ladet zum Schluss noch einen aktuellen FTDI Treiber für euer Betriebssystem runter und installiert ihn. Den passenden Treiber findet ihr in einer Tabelle weiter unten auf der Seite:
 [www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/08_driver.png"/>
+![FTDI_Driver](https://github.com/sensebox/OER/wiki/images_home/08_driver.png)
 
 Entpackt die Datei und installiert den Treiber mit einem Doppelklick auf „dpinst-x86.exe“. Falls ihr ein 64 Bit Betriebssystem nutzt, erscheint eine Meldung, woraufhin ihr die Anwendung „dpinst-amd64.exe“ ausführen müsst. Nachdem die Installation fertig ausgeführt wurde sollte folgender Dialog erscheinen:
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/09_ready.png"/>
+![Ready](https://github.com/sensebox/OER/wiki/images_home/09_ready.png)
 
 Verbindet die SenseBox über das USB-Kabel mit eurem Computer. Wenn ihr die SenseBox zum ersten Mal mit dem Computer verbindet müsst ihr kurz warten, bis der Mikrocontroller von Windows erkannt wurde. Das kann unter Umständen ein paar Minuten dauern. Unten rechts in der Taskleiste wird dann eine entsprechende Meldung erscheinen:
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/10_tray.png"/>
+![Tray](https://github.com/sensebox/OER/wiki/images_home/10_tray.png)
 
 ####2.4 Sensoren und Internetverbindung testen
 Weiter geht’s mit den folgenden Schritten:
@@ -76,7 +74,7 @@ Falls bei Schritt 3 mehrere Auswahlmöglichkeiten angezeigt werden, müsst ihr z
 Ihr könnt durch experimentieren überprüfen, ob Temperatur, Luftfeuchtigkeit oder
 Beleuchtungsstärke sich verändern. Der Luftdruck lässt sich nicht ohne weiteres beeinflussen. Er sollte grob, je nach Höhenlage und Wetterverhältnissen, zwischen 60.000 Pa und 100.000 Pa liegen. Die Intensität des UV-Lichts kann nur mit speziellen Lampen oder durch direkte Sonneneinstrahlung getestet werden. In einem geschlossen Raum sollte keine bzw. nur minimale UV-Strahlung gemessen werden können.
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/11_serial1.png"/>
+![Serial](https://github.com/sensebox/OER/wiki/images_home/11_serial1.png)
 
 Nun wird noch die Internetverbindung getestet:
 
@@ -88,4 +86,6 @@ Nun wird noch die Internetverbindung getestet:
 
 Wenn die Verbindung klappt, bekommt ihr eine entsprechende Meldung im seriellen Monitor angezeigt.
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_home/images/12_serial2.png"/>
+![Serial2](https://github.com/sensebox/OER/wiki/images_home/12_serial2.png)
+
+Im folgenden zeigen wir euch die Registrierung der senseBox auf der OpenSenseMap [weiter](https://github.com/sensebox/oer/wiki/sensebox_home_reg)
