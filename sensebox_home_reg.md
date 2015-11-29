@@ -6,8 +6,6 @@ Ein Software-Programm für einen Arduino Mikrocontroller könnt ihr an der Datei
 Öffnet dazu die folgende Internetseite und wählt die Option "Registrierung" aus. Folgt dort den 5 Schritten zur Registrierung.
 [www.opensensemap.org](http://www.opensensemap.org)
 
-#### <i class="icon-folder-open"></i> Serieller Monitor
-
 Bei Schritt 4 der Registrierung wirst du nach einem Hardware Setup gefragt. Wähle dort die „senseBox:home“ aus und setze danach den Haken bei „senseBox:home mit Ethernet“.
 
 ####3.2 Programm auf die Station laden
