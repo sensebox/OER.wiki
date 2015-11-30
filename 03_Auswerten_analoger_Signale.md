@@ -19,7 +19,7 @@ Zum Auslesen des LDRs verwendet man den Befehl analogRead(). Der Befehl liest ei
 
 ##Aufbau
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/LDR_analog_Sensor.png"/>
+![Aufbau_station_3](https://github.com/sensebox/OER/wiki/images_edu/LDR_analog_Sensor.png)
 
 ##Aufgabe 1
 Baue die abgebildete Schaltung nach und benutze die Befehle analogRead( ) und Serial.println(), um Dir die gemessenen Daten im seriellen Monitor anzeigen zu lassen.
