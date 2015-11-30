@@ -43,7 +43,7 @@ In der setup-Funktion wird mit dem Befehl pinMode(led, OUTPUT) der Port der LED 
 ***WICHTIG:*** *Jede Anweisung wird jeweils mit einem Semikolon abgeschlossen. Solltest du einmal das Semikolon vergessen, wird sich das Programm melden und dir den Fehler anzeigen. Das Programm kann deinen Sketch allerdings nicht auf logische Fehler überprüfen.*
 
 ##Aufbau
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Aufbau_Station_1.png"/>
+![Aufbau_station_1](https://github.com/sensebox/OER/wiki/images_edu/Aufbau_Station_1.png"/>
 
 ##Aufgabe 1
 Erstelle eine Schaltung in der die LED mit dem Arduino verbunden wird. Nachdem du alles verkabelt hast, kopiere deinen Sketch in die Arduino IDE.
