@@ -7,5 +7,5 @@ Hier gibt es weitere Informationen zu den Sensoren und Bauteilen, die in der sen
 
 Sensoren:
 
-* HDC100X: [hier](https://github.com/watterott/HDC100X-Breakout)
+* HDC100X: [Github-Repo](https://github.com/watterott/HDC100X-Breakout)  [Datenblatt](http://www.ti.com/lit/ds/symlink/hdc1008.pdf)
 * VEML6070: [Github-Repo](https://github.com/watterott/VEML6070-Breakout)  [Datenblatt](http://www.vishay.com/docs/84277/veml6070.pdf)
