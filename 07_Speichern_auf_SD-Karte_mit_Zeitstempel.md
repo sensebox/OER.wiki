@@ -1,4 +1,4 @@
-<img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/sensebox_logo_neu.png" width="200"/> 
+<img src="https://github.com/sensebox/OER/wiki/images_edu/sensebox_logo_neu.png" width="200"/> 
 
 #Station 7 - Speichern auf SD Karte mit Zeitstempel
 Um Veränderungen von Umweltphänomenen bestimmen zu können, müssen Zeitreihen betrachtet werden. Erst wenn die Entwicklung über die Zeit betrachtet wird, lassen sich Rückschlüsse auf die Umgebung ziehen, aber auch Vorhersagen machen. 
