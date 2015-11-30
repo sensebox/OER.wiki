@@ -7,5 +7,4 @@ Hier gibt es weitere Informationen zu den Sensoren und Bauteilen, die in der sen
 
 Sensoren:
 
-- HDC100X: [hier](https://github.com/watterott/HDC100X-Breakout)
-- 
+* HDC100X: [hier](https://github.com/watterott/HDC100X-Breakout)
