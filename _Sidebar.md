@@ -14,7 +14,7 @@
 * [Aufbau der senseBox:home und Programmierung] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
 * [Registrieren auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
 
-####[OpenSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
+####[openSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
 * [Einbinden eines eigenen Sensors](https://github.com/sensebox/oer/wiki/OSeMCustomSensor)
 
 ####[Downloads](https://github.com/sensebox/oer/wiki/Downloads)
