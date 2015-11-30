@@ -1,4 +1,4 @@
-<img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/sensebox_logo_neu.png" width="200"/> 
+<img src="https://github.com/sensebox/OER/wiki/images_edu/sensebox_logo_neu.png" width="200"/> 
 
 #Station 6 - Experimente mit Licht
 Wenn du fern siehst, das Radio anschaltest, mit deinem Smartphone eine Nachricht schreibst oder Essen in der Mikrowelle warm machst, nutzt du dabei elektromagnetische Energie. Heutzutage sind alle Menschen ständig auf diese Energie angewiesen. Ohne sie würde das Leben in modernen Städten völlig anders sein, als du es kennst.
@@ -20,12 +20,12 @@ Laut dem Datenblatt,  hat dieser Sensor eine Reichweite von 2 bis 200.000 Lux, 
 
 ##Aufbau
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Aufbau_station_6.png"/>
+![Aufbau_station_6](https://github.com/sensebox/OER/wiki/images_edu/Aufbau_station_6.png)
 
 ##Grundlagen
 Zur manuellen Programmierung benutzt du dieses Mal nur die Wire Bibliothek. Am Anfang brauchst du ein paar Konstanten, die mit der Direktive #define definiert werden. Anders als bei Variablen, belegen sie einen festen Platz im Speicher, der sich nur auslesen, aber nicht beschreiben lässt. In unserem Falle soll die Busadresse, sowie die folgenden Registeradressen des Sensors gespeichert werden. 
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Grundlagen_Station_6.png"/>
+![Grundlagen_station_6](https://github.com/sensebox/OER/wiki/images_edu/Grundlagen_station_6.png)
 
 Diese Register werden zur Konfiguration und Kommunikation benötigt:
 ```
