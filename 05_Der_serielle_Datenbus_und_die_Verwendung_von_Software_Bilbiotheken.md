@@ -18,7 +18,7 @@ Die Kommunikation des Sensors mit dem Mikrokontroller läuft über den seriellen
 Die I2C-Anschlüsse befinden sich beim Arudino Uno auf den Pins A4 (SDA) und A5 (SCL). Zusätzlich muss der Sensor noch mit einer Betriebsspannung von 3V bis 5V versorgt werden (s. Datenblatt). Die entsprechenden Anschlüsse am Sensor mit der Bezeichnung VCC (eng. für Voltage at the Common Collector; Bezeichnung für die Hauptbetriebsspannung) und GND (engl. für Ground; Bezeichnung für das Bezugspotential) müssen mit dem 3,3V bzw. mit dem GND Anschluss am Arduino Uno verbunden werden.
 
 ##Aufbau
-<img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/aufbau_station_5.png/"/>
+![Aufbau_station_5](https://github.com/sensebox/OER/wiki/images_edu/aufbau_station_5.png)
 
 ##Grundlagen
 Für die meisten gängigen Sensoren werden vom Hersteller oder auch von der Open Source Community Softwareerweiterungen (sog. Bibliotheken oder Libraries) angeboten. Bibliotheken bieten alle Funktionen an, die zur Kommunikation benötigt werden. 
