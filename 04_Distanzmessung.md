@@ -17,7 +17,7 @@ Die Entfernungsmessung mit Infrarotlicht erfolgt durch eine sog. Triangulation. 
 Die zweite Methode eine Distanz mit Hilfe elektronischer Sensoren zu messen, ist die Ultraschall-Distanzmessung. Ein Ultraschall-Distanzsensor bestimmt die Entfernung eines Objektes, indem er die Zeit misst, die ein Schallimpuls zum Objekt hin und zurück benötigt. Der Ultraschallsensor besteht aus zwei Membranen. Die eine produziert den Schall und die andere empfängt das Echo, also fast so wie Lautsprecher und Mikrofon. Wurde ein Schallimpuls ausgesendet, startet eine Stoppuhr, welche die Zeit misst, bis das Echo die zweite Membran erreicht. Aus der gemessenen Zeit lässt sich dann mit Hilfe der Schallgeschwindigkeit (1235,5 km/h) die vom Schall zurückgelegte Strecke errechnen. Die Entfernung zum Objekt entspricht der Hälfte der zurückgelegten Strecke.
 
 ##Aufbau
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Aufbau_Station_4_IR.png"/>
+![Aufbau_station_4](https://github.com/sensebox/OER/wiki/images_edu/Aufbau_Station_4_IR.png)
 
 ##Aufgabe 1
 Baue die oben abgebildete Schaltung nach und schreibe einen Sketch, der Dir die Entfernungen von Objekten anzeigen kann.
@@ -32,7 +32,7 @@ Informationen wie die Umrechnungsformeln der Sensoren gibt es immer in den Daten
 Baue den Aufbau zum Ultraschallsensor nach und erweitere den Sketch in den Grundlagen so, dass Dir die Entfernungen im Seriellen Monitor angezeigt werden.
 
 ##Aufbau
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Aufbau_Station_4_US.png"/>
+![Aufbau_station_4us](https://github.com/sensebox/OER/wiki/images_edu/Aufbau_Station_4_US.png)
 
 ##Grundlagen
 
