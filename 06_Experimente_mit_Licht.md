@@ -25,7 +25,7 @@ Laut dem Datenblatt,  hat dieser Sensor eine Reichweite von 2 bis 200.000 Lux, 
 ##Grundlagen
 Zur manuellen Programmierung benutzt du dieses Mal nur die Wire Bibliothek. Am Anfang brauchst du ein paar Konstanten, die mit der Direktive #define definiert werden. Anders als bei Variablen, belegen sie einen festen Platz im Speicher, der sich nur auslesen, aber nicht beschreiben lässt. In unserem Falle soll die Busadresse, sowie die folgenden Registeradressen des Sensors gespeichert werden. 
 
-![Grundlagen_station_6](https://github.com/sensebox/OER/wiki/images_edu/Grundlagen_station_6.png)
+![Grundlagen_station_6](https://github.com/sensebox/OER/wiki/images_edu/Grundlagen_Station_6.png)
 
 Diese Register werden zur Konfiguration und Kommunikation benötigt:
 ```
