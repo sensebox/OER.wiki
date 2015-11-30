@@ -52,7 +52,7 @@ digitalRead überprüft den aktuellen Status des Ports. Auch hier können wieder
 
 ##Aufbau
 
-<image src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/aufbau_station_2.png"/>
+![Aufbau_station_2](https://github.com/sensebox/OER/wiki/images_edu/aufbau_station_2.png)
 
 ##Aufgabe 1
 Lass Dir die folgenden Sätze im seriellen Monitor anzeigen:
