@@ -1,37 +1,17 @@
-senseBox Home -- Bauanleitung
+senseBox Home
 ===================
 
-> **Warnhinweise:**
+Einmal aufgebaut, programmiert und mit der openSenseMap synchronisiert, liefert die senseBox:home kontinuierlich ortsbezogene Messungen zu Temperatur, Luftfreuchte, Luftdruck, Beleuchtungsstärke und UV-Licht. Diese Bauanleitung für die senseBox:home ist in die folgenden drei Abschnitte unterteilt:
 
-> - Durch elektrostatische Entladung können die Bauteile beschädigt oder sogar zerstört werden! Daher solltet ihr euch z.B. an einem Heizungsrohr entladen, bevor ihr mit dem Aufbau anfangt.
-> - Elektronische Bauteile und Leiterplatten können Chemikalien enthalten. Daher solltet ihr nach dem Aufbau oder Gebrauch euch die Hände waschen.
-> - Elektronik sollte umweltfreundlich entsorgt werden und bei Sammelstellen abgegeben werden.
+* [1. Inventarliste und benötigtes Werkzeug] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
+* [2. Aufbau der senseBox:home und Programmierung] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
+* [3. Registrieren auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
+
+Bei Fragen zum Aufbau wendet euch bitte an support@sensebox.de. Das SenseBox Team wünscht euch viel Spaß mit eurer Do-It-Yourself Sensorstation!
 
 ---
-### Inhalt der SenseBox
-Bevor es los geht, solltet ihr unbedingt überprüfen, ob alle Bauteile vorhanden sind. Unterhalb findet ihr dazu eine Inventarliste.
 
-![Content](https://github.com/sensebox/OER/wiki/images_home/01_contents.png)
+> Die senseBox ist ein OpenSource Projekt und befindet sich ständig in der Weiterentwicklung. Das heißt, dass diese Anleitung nach und nach erweitert wird. 
+>Falls euch Fehler auffallen oder ihr bei der Entwicklung einsteigen wollt, meldet euch gerne bei uns!
 
-**A. Basisstation bestehend aus drei Platinen:**
-
-- Zu unterst der Mikrocontroller Wattuino Uno, der die angeschlossenen Sensoren ausließt und die Messungen ins Internet überträgt
-- Das W5500 Ethernet Shield in der Mitte ist eine Netzwerkkarte und wird für die Internetverbindung benötigt
-- Ganz oben in grün ist unser SenseBox Shield, an dem die Sensoren angeschlossen werden
-
-**B. Grundausstattung mit vier Sensoren:**
- 
-- Kombiniertes Thermo- und Hygrometer HDC1008 – Temperatur in Grad Celsius (°C) und relative Luftfeuchte in Prozent (%)
-- Barometer BMP280 – Luftdruck in Pascal (pa)
-- Luxmeter TSL45315 – Beleuchtungsstärke des sichtbaren Lichts in Lux (lx)
-- UV-Lichtsensor VEML6070 – Intensität der ultravioletten Strahlung in Mikrowatt pro Quadratzentimeter (μW/cm2)
-
-**C. Anschlusskabel für Sensoren und USB-Verbindung**
- 
-- 1x USB-Kabel für den Anschluss des Mikrocontrollers an den Computer
-- 1x langes Verbindungskabel für Thermometer bzw. Hygrometer
-- 3x kurzes Verbindungskabel für Barometer, Luxmeter und UV-Lichtsensor
-
-**D. Netzteil für den Stomanschluss**
-
-weiter gehts [hier] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
+---
