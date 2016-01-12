@@ -5,7 +5,7 @@ Einmal aufgebaut, programmiert und mit der openSenseMap synchronisiert, liefert 
 
 * [1. Inventarliste und benötigtes Werkzeug] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
 * [2. Aufbau der senseBox:home und Programmierung] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
-* [3. Registrieren auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
+* [3. Registrierung auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
 
 Bei Fragen zum Aufbau wendet euch bitte an support@sensebox.de. Das SenseBox Team wünscht euch viel Spaß mit eurer Do-It-Yourself Sensorstation!
 

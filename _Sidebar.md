@@ -11,9 +11,10 @@
 * [Station 7:](https://github.com/sensebox/oer/wiki/07_Speichern_auf_SD-Karte_mit_Zeitstempel) Speichern auf SD-Karte
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
-* [1. Inventarliste und benötigtes Werkzeug] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
+* [1. Inventarliste] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
 * [2. Aufbau und Programmierung] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
 * [3. Registrieren auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
+* [4. Beispielanwendung] (https://github.com/sensebox/oer/wiki/sensebox_home_anwendung)
 
 ####[openSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
 * [Einbinden eines eigenen Sensors](https://github.com/sensebox/oer/wiki/OSeMCustomSensor)
