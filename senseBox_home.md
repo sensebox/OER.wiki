@@ -9,7 +9,7 @@ senseBox Home -- Bauanleitung
 
 ---
 ### Inhalt der SenseBox
-Bevor es los geht, solltet ihr unbedingt überprüfen, 0b alle Bauteile vorhanden sind. Unterhalb findet ihr dazu eine Inventarliste.
+Bevor es los geht, solltet ihr unbedingt überprüfen, ob alle Bauteile vorhanden sind. Unterhalb findet ihr dazu eine Inventarliste.
 
 ![Content](https://github.com/sensebox/OER/wiki/images_home/01_contents.png)
 
