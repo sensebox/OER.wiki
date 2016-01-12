@@ -7,14 +7,15 @@
 ---
 
 ### 2.1 Aufbau der SenseBox
-Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
+Hier wird in nur wenigen Schritten eure Messstation zusammengebaut. 
 
-####2.1.1 Sensoren Anschließen
-In Fach B der SenseBox befinden sich die vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
+> Die senseBox wird entweder über das USB-Kabel oder über das Netzteil mit Strom versorgt. Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
+
+####2.1.1 Anschließen der Sensoren 
+Im Bausatz der senseBox:home befinden sich vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen nur am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
 ![Connection](https://github.com/sensebox/OER/wiki/images_home/02_connection.png)
 
-Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
-
+> Das lange Verbindungskabel ist für den HDC1008 gedacht!
 
 ---
 
@@ -25,7 +26,7 @@ Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Supp
 
 >Wir erläutern hier die Installation für Windows 7.
 
-####2.2.1 Arduino Software installieren
+####2.2.1 Arduino Software herunterladen
 Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Datein von der Arduino Homepage herunter:
 
 [www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)

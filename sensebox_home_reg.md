@@ -1,14 +1,14 @@
-###3. Online Aktivierung
+###3.1 Online Aktivierung
 Hier wird die Einbindung der SenseBox in unser Sensornetzwerk durch die Registrierung auf der OpenSenseMap beschrieben.
 
-####3.1 Registrierung auf der OpenSenseMap
+####3.1.1 Registrierung auf der OpenSenseMap
 Ein Software-Programm für einen Arduino Mikrocontroller könnt ihr an der Dateiendung „.ino“ erkennen. Eine solche Ino-Datei benötigt ihr, um eure SenseBox mit der OpenSenseMap im Internet zu verbinden. Den passenden Sketch bekommt ihr zusammen mit einer E-Mail zugeschickt, wenn ihr eure Station bei auf der OpenSenseMap registriert.
 Öffnet dazu die folgende Internetseite und wählt die Option "Registrierung" aus. Folgt dort den 5 Schritten zur Registrierung.
 [www.opensensemap.org](http://www.opensensemap.org)
 
 Bei Schritt 4 der Registrierung wirst du nach einem Hardware Setup gefragt. Wähle dort die „senseBox:home“ aus und setze danach den Haken bei „senseBox:home mit Ethernet“.
 
-####3.2 Programm auf die Station laden
+####3.1.2 Programm auf die Station laden
 Nachdem ihr den Anhang der Email herunter geladen habt, müsst ihr dieses Programm auf eure SenseBox laden. Wie man genau ein Programm auf den Mikrocontroller lädt, ist bereits in Abschnitt 2.3 ausführlich erklärt worden. Hier die Schritte in der Übersicht:
 
 - Arduino Anwendung öffnen

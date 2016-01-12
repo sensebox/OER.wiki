@@ -19,12 +19,13 @@ Bevor es los geht, solltet ihr unbedingt überprüfen, ob alle Bauteile vorhande
 **C. Anschlusskabel für Sensoren und USB-Verbindung**
  
 - 1x USB-Kabel für den Anschluss des Mikrocontrollers an den Computer
-- 1x langes Verbindungskabel für Thermometer bzw. Hygrometer
+- 1x langes Verbindungskabel für kombiniertes Thermo- bzw. Hygrometer
 - 3x kurzes Verbindungskabel für Barometer, Luxmeter und UV-Lichtsensor
 
 **D. Netzteil für den Stomanschluss**
 
+> Des weiteren wird ein LAN-Kabel benötigt, welches NICHT im Lieferumfang vorhanden ist.
+
 ---
 
 #### Weiter zu Kapitel 2 geht es [hier] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau).
-
