@@ -1,5 +1,5 @@
 
-### 1.1 Inhalt der SenseBox
+### 1 Inhalt der SenseBox
 Bevor es los geht, solltet ihr unbedingt überprüfen, ob alle Bauteile vorhanden sind. Unterhalb findet ihr dazu eine Inventarliste.
 
 

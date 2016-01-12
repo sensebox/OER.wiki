@@ -11,7 +11,7 @@ Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
 
 > Die senseBox wird entweder über das USB-Kabel oder über das Netzteil mit Strom versorgt. Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
 
-####2.1.1 Anschließen der Sensoren 
+####2.1.1 Sensoren mit Basisstation verbinden
 Im Bausatz der senseBox:home befinden sich vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen nur am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
 ![Connection](https://github.com/sensebox/OER/wiki/images_home/02_connection.png)
 
