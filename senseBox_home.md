@@ -6,7 +6,7 @@ Einmal aufgebaut, programmiert und mit der openSenseMap synchronisiert, liefert 
 * [1. Inhalt der senseBox:home] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
 * [2. Aufbau und Softwareinstallation] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
 * [3. Onlineregistrierung und Programmierung] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
-* [4. Beispielianwendung mit Gehäuse] (https://github.com/sensebox/oer/wiki/sensebox_home_anwendung)
+* [4. Beispielanwendung mit Gehäuse] (https://github.com/sensebox/oer/wiki/sensebox_home_anwendung)
 
 Bei Fragen zum Aufbau wendet euch bitte an support@sensebox.de. Das SenseBox Team wünscht euch viel Spaß mit eurer Do-It-Yourself Sensorstation!
 
