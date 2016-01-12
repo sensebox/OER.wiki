@@ -6,26 +6,26 @@
 
 ---
 
-### 1. Zusammenbau der SenseBox
+### 2.1 Aufbau der SenseBox
 Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
-####1.1 Sensoren Anschließen
+
+####2.1.1 Sensoren Anschließen
 In Fach B der SenseBox befinden sich die vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
 ![Connection](https://github.com/sensebox/OER/wiki/images_home/02_connection.png)
 
 Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
 
 
-#### 1.3 Zusätzliches Zubehör
-Um die SenseBox draußen aufzubauen, braucht ihr noch ein ausreichend langes Netzwerkkabel, sowie ein Gehäuse. Bei dem Gehäuse müsst ihr darauf achten, dass es einen transparenten Deckel ohne Filterwirkung hat, damit sinnvolle Lichtmessungen gemacht werden können. Zusätzliche Kosten für ein Gehäuse belaufen sich 20 bis 30 Euro. Der Einbau der SenseBox in ein Gehäuse wird nicht in dieser Anleitung thematisiert, zusätzliche Tutorials dafür findet ihr aber auf unserer Homepage.
-
 ---
 
-###2. Vorbereitung
-Bevor die SenseBox aktiviert werden kann müsst ihr Treiber, sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam, einen Testlauf durchzuführen, um zu überprüfen, ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft. Wir erläutern hier die Installation für Windows 7.
+###2.2 Treiber und Softwareinstallation
+Bevor die SenseBox aktiviert werden kann müsst ihr Treiber, sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft. 
 
-Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support. Kontaktdaten und Ansprechpartner findet ihr im Anhang.
+Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter support@sensebox.de.
 
-####2.1 Arduino Software installieren
+>Wir erläutern hier die Installation für Windows 7.
+
+####2.2.1 Arduino Software installieren
 Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Datein von der Arduino Homepage herunter:
 
 [www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)
@@ -38,7 +38,7 @@ Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher
 
 Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei.
 
-####2.2 Arduino Erweiterungen installieren
+####2.2.2 Arduino Erweiterungen installieren
 Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter 
 
 [Downloads](https://github.com/sensebox/oer/wiki/Downloads)
@@ -51,7 +51,7 @@ Setzt im folgenden Dialogfeld den Haken unten und bestätigt mit „Ja“. Darau
 
 ![Replace](https://github.com/sensebox/OER/wiki/images_home/07_replace.png)
 
-####2.3 Treiber Installieren
+####2.2.3 Treiber Installieren
 Ladet zum Schluss noch einen aktuellen FTDI Treiber für euer Betriebssystem runter und installiert ihn. Den passenden Treiber findet ihr in einer Tabelle weiter unten auf der Seite:
 [www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
 
@@ -65,7 +65,7 @@ Verbindet die SenseBox über das USB-Kabel mit eurem Computer. Wenn ihr die Sens
 
 ![Tray](https://github.com/sensebox/OER/wiki/images_home/10_tray.png)
 
-####2.4 Sensoren und Internetverbindung testen
+####2.2.4 Sensoren und Internetverbindung testen
 Weiter geht’s mit den folgenden Schritten:
 
  - Arduino Anwendung starten
@@ -96,4 +96,6 @@ Wenn die Verbindung klappt, bekommt ihr eine entsprechende Meldung im seriellen 
 
 ![Serial2](https://github.com/sensebox/OER/wiki/images_home/12_serial2.png)
 
-Im folgenden zeigen wir euch die Registrierung der senseBox auf der OpenSenseMap [weiter](https://github.com/sensebox/oer/wiki/sensebox_home_reg)
+---
+
+#### Weiter zur Onlineregistrierung in Kapitel 3 geht es [hier](https://github.com/sensebox/oer/wiki/sensebox_home_reg).

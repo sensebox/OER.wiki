@@ -12,8 +12,8 @@
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
 * [1. Inventarliste] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
-* [2. Aufbau und Programmierung] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
-* [3. Registrieren auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
+* [2. Vorbereitung und Aufbau] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
+* [3. Registrierung auf der OSeM] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
 * [4. Beispielanwendung] (https://github.com/sensebox/oer/wiki/sensebox_home_anwendung)
 
 ####[openSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)

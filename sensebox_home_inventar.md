@@ -24,8 +24,7 @@ Bevor es los geht, solltet ihr unbedingt überprüfen, ob alle Bauteile vorhande
 
 **D. Netzteil für den Stomanschluss**
 
-weiter gehts [hier] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
+---
 
-### 1.2 Benötigtes Werkzeug
+#### Weiter zu Kapitel 2 geht es [hier] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau).
 
-### 1.3 Ein passendes Gehäuse
