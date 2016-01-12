@@ -22,5 +22,6 @@ Luftdrucksensor im Gehäuse mit etwas Heißkleber befestigen. Danach die beiden 
 4. Temperatursensor anbringen
 Da im Gehäuse Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst werden, muss der HDC1008 außerhalb angebracht werden und gleichzeitig von Regen oder Spritzwasser geschützt werden. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen und führen es in ein kleines separates Gehäuse ein, in das ebenfalls kleine Löcher zur Belüftung gebohrt werden.
 
+---
 
-#### 4.2
+#### 4.2 Aufstellen im Freien

@@ -6,6 +6,8 @@ Ein Software-Programm für einen Arduino Mikrocontroller könnt ihr an der Datei
 Öffnet dazu die folgende Internetseite und wählt die Option "Registrierung" aus. Folgt dort den 5 Schritten zur Registrierung.
 [www.opensensemap.org](http://www.opensensemap.org)
 
+> Für die User die eine senseBox im Rahmen der Make Light Initiative gesendet bekommen haben, bitte in Schritt 2 bei der Gruppenkennzeichnung ***MakeLight*** angeben!
+
 Bei Schritt 4 der Registrierung wirst du nach einem Hardware Setup gefragt. Wähle dort die „senseBox:home“ aus und setze danach den Haken bei „senseBox:home mit Ethernet“.
 
 ####3.1.2 Programm auf die Station laden

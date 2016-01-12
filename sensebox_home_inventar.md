@@ -31,13 +31,17 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 - 1x langes Verbindungskabel für kombiniertes Thermo- bzw. Hygrometer
 - 3x kurzes Verbindungskabel für Barometer, Luxmeter und UV-Lichtsensor
 
-**Netzteil für den Stomanschluss**
+**Netzteil**
+
+- 9V Netzteil (670mA)
 
 ##### 1.1.2 NICHT im Lieferumgfang enthalten
 
 - LAN-Kabel für den Anschluss der senseBox an euren Router
 - Gehäuse für eine wetterfeste Unterbringung der Elektronik
 - Werkzeuge für den Aufbau wie z.B. Heißklebepistole
+
+---
 
 ### 1.2 Aufbau der SenseBox
 Hier wird in nur wenigen Schritten eure Messstation zusammengebaut. 

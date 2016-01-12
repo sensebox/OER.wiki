@@ -1,15 +1,17 @@
 
 ###2. Treiber und Softwareinstallation
-Bevor die SenseBox aktiviert werden kann müsst ihr Treiber, sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft. 
+>Im Folgenden erläutern wir die Installation am Beispiel von Windows 7.
+
+Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft. 
 
 Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter support@sensebox.de.
 
->Wir erläutern hier die Installation für Windows 7.
-
 ####2.1 Arduino Software herunterladen
+>Für einen reibungslosen Ablauf bitte Arduino 1.6.5 oder höher nutzen.
+
 Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Datein von der Arduino Homepage herunter:
 
-[www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)
+####[www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)
 
 ![Arduino_DL](https://github.com/sensebox/OER/wiki/images_home/03_arduino-dl.png)
 
@@ -20,19 +22,21 @@ Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher
 Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei.
 
 ####2.2 Arduino Erweiterungen installieren
-Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter 
+Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter:
 
-[Downloads](https://github.com/sensebox/oer/wiki/Downloads)
+####[SenseBox Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
 Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem Verzeichnis in den Arduino Ordner. Wenn ihr gefragt werdet ob bestehende Dateien ersetz werden sollen, folgt den Anweisungen unten auf der Seite.
 
 ![Copy](https://github.com/sensebox/OER/wiki/images_home/06_copy.png)
 
-Setzt im folgenden Dialogfeld den Haken unten und bestätigt mit „Ja“. Daraufhin öffnet sich ein neues Fenster, in dem ihr wieder den Haken setzt, und „Kopieren und ersetzen“ auswählt.
+Setzt nun, wie unten dargestellt, im ersten Dialogfeld den Haken unten und bestätigt mit „Ja“. Daraufhin öffnet sich ein neues Fenster, in dem ihr wieder den Haken setzt, und „Kopieren und ersetzen“ auswählt.
 
 ![Replace](https://github.com/sensebox/OER/wiki/images_home/07_replace.png)
 
 ####2.3 Treiber Installieren
+>Bitte Treiberversion 2.12.06 oder höher installieren!
+
 Ladet zum Schluss noch einen aktuellen FTDI Treiber für euer Betriebssystem runter und installiert ihn. Den passenden Treiber findet ihr in einer Tabelle weiter unten auf der Seite:
 [www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
 
@@ -46,7 +50,7 @@ Verbindet die SenseBox über das USB-Kabel mit eurem Computer. Wenn ihr die Sens
 
 ![Tray](https://github.com/sensebox/OER/wiki/images_home/10_tray.png)
 
-####2.4 Sensoren und Internetverbindung testen
+####2.4 Sensoren testen
 Weiter geht’s mit den folgenden Schritten:
 
  - Arduino Anwendung starten
@@ -61,10 +65,11 @@ Falls bei Schritt 3 mehrere Auswahlmöglichkeiten angezeigt werden, müsst ihr z
  - Den seriellen Monitor über das **Lupe** Icon starten
 
 Ihr könnt durch experimentieren überprüfen, ob Temperatur, Luftfeuchtigkeit oder
-Beleuchtungsstärke sich verändern. Der Luftdruck lässt sich nicht ohne weiteres beeinflussen. Er sollte grob, je nach Höhenlage und Wetterverhältnissen, zwischen 60.000 Pa und 100.000 Pa liegen. Die Intensität des UV-Lichts kann nur mit speziellen Lampen oder durch direkte Sonneneinstrahlung getestet werden. In einem geschlossen Raum sollte keine bzw. nur minimale UV-Strahlung gemessen werden können.
+Beleuchtungsstärke sich verändern. Der Luftdruck lässt sich nicht ohne weiteres beeinflussen. Er sollte grob, je nach Höhenlage und Wetterverhältnissen, zwischen 600 hPa und 1000 hPa liegen. Die Intensität des UV-Lichts kann nur mit speziellen Lampen oder durch direkte Sonneneinstrahlung getestet werden. In einem geschlossen Raum sollte keine bzw. nur minimale UV-Strahlung gemessen werden können.
 
 ![Serial](https://github.com/sensebox/OER/wiki/images_home/11_serial1.png)
 
+####2.5 Verbindung zur openSenseMap testen
 Nun wird noch die Internetverbindung getestet:
 
 - Seriellen Monitor (Fenster mit den Messwerten) schließen
@@ -76,6 +81,8 @@ Nun wird noch die Internetverbindung getestet:
 Wenn die Verbindung klappt, bekommt ihr eine entsprechende Meldung im seriellen Monitor angezeigt.
 
 ![Serial2](https://github.com/sensebox/OER/wiki/images_home/12_serial2.png)
+
+> Damit die Datenübertragung funktioniert darf der Prot 8000 nicht von eurem Router geblockt werden. Im Normalfall ist dieser Port aber frei gegeben.
 
 ---
 
