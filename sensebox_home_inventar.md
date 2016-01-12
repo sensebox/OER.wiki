@@ -7,10 +7,10 @@
 ---
 
 
-#### 1.1 Inventarliste
+### 1.1 Inventarliste
 Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
-##### 1.1.1 Inhalt der SenseBox
+#### 1.1.1 Inhalt der SenseBox
 
 **Basisstation bestehend aus drei Platinen:**
 
@@ -35,10 +35,10 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 - 9V Netzteil (670mA)
 
-##### 1.1.2 NICHT im Lieferumgfang enthalten
+#### 1.1.2 NICHT im Lieferumgfang enthalten
 
 - LAN-Kabel für den Anschluss der senseBox an euren Router
-- Gehäuse für eine wetterfeste Unterbringung der Elektronik
+- Gehäuse für eine wetterfeste Installation der Elektronik
 - Werkzeuge für den Aufbau wie z.B. Heißklebepistole
 
 ---
@@ -49,6 +49,7 @@ Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
 > Die senseBox wird entweder über das USB-Kabel oder über das Netzteil mit Strom versorgt. Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
 
 Im Bausatz der senseBox:home befinden sich vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen nur am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
+
 ![Connection](https://github.com/sensebox/OER/wiki/images_home/02_connection.png)
 
 > Das lange Verbindungskabel ist für den HDC1008 gedacht!

@@ -38,7 +38,8 @@ Setzt nun, wie unten dargestellt, im ersten Dialogfeld den Haken unten und best�
 >Bitte Treiberversion 2.12.06 oder höher installieren!
 
 Ladet zum Schluss noch einen aktuellen FTDI Treiber für euer Betriebssystem runter und installiert ihn. Den passenden Treiber findet ihr in einer Tabelle weiter unten auf der Seite:
-[www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
+
+####[www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
 
 ![FTDI_Driver](https://github.com/sensebox/OER/wiki/images_home/08_driver.png)
 

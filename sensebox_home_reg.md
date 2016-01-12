@@ -20,3 +20,7 @@ Nachdem ihr den Anhang der Email herunter geladen habt, müsst ihr dieses Progra
 - Warten bis das Programm übertragen wurde
 
 Wenn alles richtig gelaufen ist, könnt ihr nun auf der OpenSenseMap eure Station auswählen und verfolgen wie kontinuierlich Messungen übertragen werden. Probiert es aus und sucht dort eure SenseBox!
+
+---
+
+#### Weiter zur Beispielanwendung in Kapitel 4 geht es [hier](https://github.com/sensebox/oer/wiki/sensebox_home_anwendung).
