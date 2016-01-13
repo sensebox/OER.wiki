@@ -6,7 +6,7 @@ Zudem braucht ihr noch eine Heißklebepistole, Bohrmaschine und einen Schraubend
 #### 4.1 Gehäuseaufbau
 Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/datasheets/1706903.pdf) der Firma FIBOX. 
 
-![FIBOX](https://github.com/sensebox/OER/wiki/images_home/10_tray.png)
+![FIBOX](https://github.com/sensebox/OER/wiki/images_home/Fibox.jpg)
 
 [Hier zu bestellen](http://de.farnell.com/fibox/pc-d-85-t/box-polycarbonat-ip67-deckel-klar/dp/1004124) beim Farnell Onlineshop.
 
