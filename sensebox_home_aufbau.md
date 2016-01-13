@@ -47,7 +47,7 @@ Entpackt die Datei und installiert den Treiber mit einem Doppelklick auf „dpin
 
 ![Ready](https://github.com/sensebox/OER/wiki/images_home/09_ready.png)
 
-Verbindet die SenseBox über das USB-Kabel mit eurem Computer. Wenn ihr die SenseBox zum ersten Mal mit dem Computer verbindet müsst ihr kurz warten, bis der Mikrocontroller von Windows erkannt wurde. Das kann unter Umständen ein paar Minuten dauern. Unten rechts in der Taskleiste wird dann eine entsprechende Meldung erscheinen:
+Verbindet die senseBox über das USB-Kabel mit eurem Computer. Wenn ihr die senseBox zum ersten Mal mit dem Computer verbindet müsst ihr kurz warten, bis der Mikrocontroller von Windows erkannt wurde. Das kann unter Umständen ein paar Minuten dauern. Unten rechts in der Taskleiste wird dann eine entsprechende Meldung erscheinen:
 
 ![Tray](https://github.com/sensebox/OER/wiki/images_home/10_tray.png)
 
@@ -74,8 +74,8 @@ Beleuchtungsstärke sich verändern. Der Luftdruck lässt sich nicht ohne weiter
 Nun wird noch die Internetverbindung getestet:
 
 - Seriellen Monitor (Fenster mit den Messwerten) schließen
-- Netzwerkkabel von eurem Heimnetzwerk mit der SenseBox verbinden
-- In Menüleiste Datei → Beispiele → SenseBox → _02_network_test auswählen
+- Netzwerkkabel von eurem Heimnetzwerk mit der senseBox verbinden
+- In Menüleiste Datei → Beispiele → senseBox → _02_network_test auswählen
 - Das Programm über das **Pfeil** Icon auf den Mikrocontroller laden
 - Den seriellen Monitor über das **Lupe** Icon starten
 
