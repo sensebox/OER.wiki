@@ -2,20 +2,20 @@
 ###2. Treiber und Softwareinstallation
 >Im Folgenden erläutern wir die Installation am Beispiel von Windows 7.
 
-Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft. 
+Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft.
 
 Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter support@sensebox.de.
 
 ####2.1 Arduino Software herunterladen
 >Für einen reibungslosen Ablauf bitte Arduino 1.6.5 oder höher nutzen.
 
-Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Datein von der Arduino Homepage herunter:
+Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Dateien von der Arduino Homepage herunter:
 
 ####[www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)
 
 ![Arduino_DL](https://github.com/sensebox/OER/wiki/images_home/03_arduino-dl.png)
 
-Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher werdet ihr vor dem Download nach einer Spende gefragt, das könnt ihr überspringen indem ihr auf „Just Download“ klickt.
+Arduino ist ein Open-Source Projekt und wird durch Spenden mit finanziert. Daher werdet ihr vor dem Download nach einer Spende gefragt, das könnt ihr überspringen indem ihr auf „Just Download“ klickt.
 
 ![Arduino_donate](https://github.com/sensebox/OER/wiki/images_home/04_donate.png)
 
@@ -26,7 +26,7 @@ Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar E
 
 ####[SenseBox Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
-Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem Verzeichnis in den Arduino Ordner. Wenn ihr gefragt werdet ob bestehende Dateien ersetz werden sollen, folgt den Anweisungen unten auf der Seite.
+Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem Verzeichnis in den Arduino Ordner. Wenn ihr gefragt werdet ob bestehende Dateien ersetzt werden sollen, folgt den Anweisungen unten auf der Seite.
 
 ![Copy](https://github.com/sensebox/OER/wiki/images_home/06_copy.png)
 
@@ -57,7 +57,7 @@ Weiter geht’s mit den folgenden Schritten:
  - Arduino Anwendung starten
  - Unter Werkzeuge → Board das Arduino Uno auswählen
  - Unter Werkzeuge → COM-Port den entsprechenden Anschluss wählen
- 
+
 Falls bei Schritt 3 mehrere Auswahlmöglichkeiten angezeigt werden, müsst ihr zuerst den richtigen COM-Port im Geräte Manager raus suchen. Dazu findet ihr eine ausführliche Beschreibung im Anhang. Ladet nun das Programm, um die Sensoren zu testen und übertragt es auf die Messstation:
 
  - In der Menüleiste Datei → Beispiele → SenseBox → _01_sensor_test auswählen
