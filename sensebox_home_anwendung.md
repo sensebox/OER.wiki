@@ -16,25 +16,25 @@ Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/da
 ##### 4.1.1 Kabelführung bohren
 Durch eine 15-20mm Bohrung im Boden des Gehäuses werden Strom- und Netzwerkkabel gelegt, sowie das lange Verbindungskabel für den HDC1008 Temperatur-/Luftfeuchtesensor:
 
-[Bohrung](https://github.com/sensebox/OER/wiki/images_home/bohrung.JPG)
+![bohrung](https://github.com/sensebox/OER/wiki/images_home/bohrung.JPG)
 
 ##### 4.1.2 Hauptplatinen festkleben - 
 Dazu setzen wir im Gehäuse einige Klebepunkte mit dem Heißkleber und drücken die Hauptplatine 1 Minute an, bis der Kleber getrocknet ist:
 
-[Ankleben](https://github.com/sensebox/OER/wiki/images_home/ankleben.JPG)
+![ankleben](https://github.com/sensebox/OER/wiki/images_home/ankleben.JPG)
 
 ##### 4.1.3 Sensoren befestigen - 
 Es sollte darauf geachtet werden, dass ***keine Kleberreste*** auf die Oberseite der Sensorplatinen kommt! Beim festkleben der Sensoren reicht schon ein wenig Heißkleber aus:
 
-[Ankleben](https://github.com/sensebox/OER/wiki/images_home/kleber.JPG)
+![kleber](https://github.com/sensebox/OER/wiki/images_home/kleber.JPG)
 
 Die beiden Lichtsensoren oben auf das sensebox Shield kleben. Die beiden Lichtsensoren sollten "freie Sicht" zum transparenten Deckel haben und nicht von den Kabeln bedeckt werden:
 
-[lichtsensoren](https://github.com/sensebox/OER/wiki/images_home/lichtsensoren.JPG)
+![lichtsensor](https://github.com/sensebox/OER/wiki/images_home/lichtsensor.JPG)
 
-Luftdrucksensor im Gehäuse mit etwas Heißkleber befestigen. 
+Luftdrucksensor ebenfalls im Gehäuse mit etwas Heißkleber weiter vorne befestigen: 
 
-IMAGE_MISSING
+![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensoren.JPG)
 
 ##### 4.1.4 Temperatursensor anbringen - 
 Da im Gehäuse Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst werden, muss der HDC1008 außerhalb angebracht werden und gleichzeitig von Regen oder Spritzwasser geschützt werden. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen und führen es in ein kleines separates Gehäuse ein, in das ebenfalls kleine Löcher zur Belüftung gebohrt werden:
