@@ -1,27 +1,38 @@
 ### 4. Beispielanwendung
 Um die senseBox draußen aufzubauen, braucht ihr noch ein ausreichend langes Netzwerkkabel, sowie ein wasserfestes Gehäuse. Bei dem Gehäuse müsst ihr darauf achten, dass es einen transparenten Deckel ohne Lichtfilterwirkung hat, damit sinnvolle Lichtmessungen gemacht werden können. Zusätzliche Kosten für ein Gehäuse belaufen sich auf ca. 20€. 
 
-Zudem braucht ihr noch eine Heißklebepistole, Bohrmaschine und einen Schraubendreher.
+Zudem braucht ihr noch eine Heißklebepistole, Bohrmaschine ,Schraubendreher sowie ein paar Kabelbinder zur Befestigung.
+
+---
 
 #### 4.1 Gehäuseaufbau
-Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/datasheets/1706903.pdf) der Firma FIBOX. 
+Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/datasheets/1706903.pdf) der Firma FIBOX:
 
 ![FIBOX](https://github.com/sensebox/OER/wiki/images_home/Fibox.jpg)
 
 [Hier zu bestellen](http://de.farnell.com/fibox/pc-d-85-t/box-polycarbonat-ip67-deckel-klar/dp/1004124) beim Farnell Onlineshop.
 
+
 ##### 4.1.1 Kabelführung bohren
 Durch eine 15-20mm Bohrung im Boden des Gehäuses werden Strom- und Netzwerkkabel gelegt, sowie das lange Verbindungskabel für den HDC1008 Temperatur-/Luftfeuchtesensor:
 
-IMAGE_MISSING
+[Bohrung](https://github.com/sensebox/OER/wiki/images_home/bohrung.JPG)
 
 ##### 4.1.2 Hauptplatinen festkleben - 
 Dazu setzen wir im Gehäuse einige Klebepunkte mit dem Heißkleber und drücken die Hauptplatine 1 Minute an, bis der Kleber getrocknet ist:
 
-IMAGE_MISSING
+[Ankleben](https://github.com/sensebox/OER/wiki/images_home/ankleben.JPG)
 
 ##### 4.1.3 Sensoren befestigen - 
-Luftdrucksensor im Gehäuse mit etwas Heißkleber befestigen. Danach die beiden Lichtsensoren oben auf das sensebox Shield kleben. Beim festkleben ist darauf zu achten, dass ***keine Kleberreste*** auf die Oberfläche der Sensoren kommt! Außerdem sollten die beiden Lichtsensoren "freie Sicht" nach oben haben und nicht von den Kabeln bedeckt werden:
+Es sollte darauf geachtet werden, dass ***keine Kleberreste*** auf die Oberseite der Sensorplatinen kommt! Beim festkleben der Sensoren reicht schon ein wenig Heißkleber aus:
+
+[Ankleben](https://github.com/sensebox/OER/wiki/images_home/kleber.JPG)
+
+Die beiden Lichtsensoren oben auf das sensebox Shield kleben. Die beiden Lichtsensoren sollten "freie Sicht" zum transparenten Deckel haben und nicht von den Kabeln bedeckt werden:
+
+[lichtsensoren](https://github.com/sensebox/OER/wiki/images_home/lichtsensoren.JPG)
+
+Luftdrucksensor im Gehäuse mit etwas Heißkleber befestigen. 
 
 IMAGE_MISSING
 
@@ -29,6 +40,11 @@ IMAGE_MISSING
 Da im Gehäuse Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst werden, muss der HDC1008 außerhalb angebracht werden und gleichzeitig von Regen oder Spritzwasser geschützt werden. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen und führen es in ein kleines separates Gehäuse ein, in das ebenfalls kleine Löcher zur Belüftung gebohrt werden:
 
 IMAGE_MISSING
+
+##### 4.1.5 Kabelzugang abdichten
+Damit kein Wasser durch die Kabelführung ins Innere des Gehäuses eindringt, muss diese Öffnung abgedichtet werden. Dazu eignet sich Dichtungsmasse oder auch Heißkleber:
+
+
 
 ---
 
