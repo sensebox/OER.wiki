@@ -1,4 +1,8 @@
+
+
 ### 4. Beispielanwendung
+Die Beispielanwendung setzt voraus, dass die senseBox vorher auf der openSenseMap registriert und programmiert wurde ([siehe Schritt 3](https://github.com/sensebox/oer/wiki/sensebox_home_reg)).
+
 Um die senseBox draußen aufzubauen, braucht ihr noch ein ausreichend langes Netzwerkkabel, sowie ein wasserfestes Gehäuse. Bei dem Gehäuse müsst ihr darauf achten, dass es einen transparenten Deckel ohne Lichtfilterwirkung hat, damit sinnvolle Lichtmessungen gemacht werden können. Zusätzliche Kosten für ein Gehäuse belaufen sich auf ca. 20€. 
 
 Zudem braucht ihr noch eine Heißklebepistole, Bohrmaschine ,Schraubendreher sowie ein paar Kabelbinder zur Befestigung.
@@ -14,16 +18,18 @@ Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/da
 
 
 ##### 4.1.1 Kabelführung bohren
-Durch eine 15-20mm Bohrung im Boden des Gehäuses werden Strom- und Netzwerkkabel gelegt, sowie das lange Verbindungskabel für den HDC1008 Temperatur-/Luftfeuchtesensor:
+Durch eine ca. 15mm breite Bohrung im Boden des Gehäuses werden Strom- und Netzwerkkabel gelegt, sowie das lange Verbindungskabel für den HDC1008 Temperatur-/Luftfeuchtesensor:
 
 ![bohrung](https://github.com/sensebox/OER/wiki/images_home/bohrung.JPG)
 
-##### 4.1.2 Hauptplatinen festkleben - 
-Dazu setzen wir im Gehäuse einige Klebepunkte mit dem Heißkleber und drücken die Hauptplatine 1 Minute an, bis der Kleber getrocknet ist:
+
+##### 4.1.2 Hauptplatinen festkleben
+Dazu setzen wir im Gehäuse einige Klebepunkte mit dem Heißkleber und drücken die Hauptplatine an, bis der Kleber getrocknet ist:
 
 ![ankleben](https://github.com/sensebox/OER/wiki/images_home/ankleben.JPG)
 
-##### 4.1.3 Sensoren befestigen - 
+
+##### 4.1.3 Sensoren befestigen
 Es sollte darauf geachtet werden, dass ***keine Kleberreste*** auf die Oberseite der Sensorplatinen kommt! Beim festkleben der Sensoren reicht schon ein wenig Heißkleber aus:
 
 ![kleber](https://github.com/sensebox/OER/wiki/images_home/kleber.JPG)
@@ -36,15 +42,18 @@ Luftdrucksensor ebenfalls im Gehäuse mit etwas Heißkleber weiter vorne befesti
 
 ![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensoren.JPG)
 
-##### 4.1.4 Temperatursensor anbringen - 
-Da im Gehäuse Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst werden, muss der HDC1008 außerhalb angebracht werden und gleichzeitig von Regen oder Spritzwasser geschützt werden. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen und führen es in ein kleines separates Gehäuse ein, in das ebenfalls kleine Löcher zur Belüftung gebohrt werden:
 
-IMAGE_MISSING
+##### 4.1.4 Temperatursensor anbringen 
+Im Gehäuse werden Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst. Daher muss der HDC1008 außerhalb in einem zweiten Gehäuse angebracht werden, in dem er vor Regen oder Spritzwasser geschützt ist. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen, verbinden es mit dem Sensor welcher in das Gehäuse geklebt wird:
+
+![Thermometer](https://github.com/sensebox/OER/wiki/images_home/tempsen.JPG)
+
 
 ##### 4.1.5 Kabelzugang abdichten
+Als letztes noch Strom- und Netzwerkkabel durch das Bohrloch ins Gehäuse legen und 
 Damit kein Wasser durch die Kabelführung ins Innere des Gehäuses eindringt, muss diese Öffnung abgedichtet werden. Dazu eignet sich Dichtungsmasse oder auch Heißkleber:
 
-
+![Thermometer](https://github.com/sensebox/OER/wiki/images_home/tempsen.JPG)
 
 ---
 
@@ -52,9 +61,8 @@ Damit kein Wasser durch die Kabelführung ins Innere des Gehäuses eindringt, mu
 >***ACHTUNG:*** 
 Falls der Stromstecker nach draußen verlängert werden muss, ist unbeding darauf zu achten, dass eine wetterfeste Verteilerdose verwendet wird! Diese sollte mindestens die [Schutzart IP65](http://www.ncps.de/NetCare_Trier/Lexikon/IP_Schutzarten/) erfüllen.
 
-Sucht euch einen Standort für die Station, an dem ihr eure Daten aufnehmen wollt. Im besten Falle sollte dieser Standort exponiert unter freiem Himmel sein. Da die Lage der Station allerdings durch länge der Kabel begrenzt ist, werden die privaten Stationen in der Regel auf einem Balkon oder an einer Häuserwand befestigt. Hier ein Beispiel:
+Sucht euch einen Standort für die Station, an dem ihr eure Daten aufnehmen wollt. Im besten Falle sollte dieser Standort exponiert unter freiem Himmel sein. Da die Lage der Station allerdings durch länge der Kabel begrenzt ist, werden die privaten Stationen in der Regel auf einem Balkon oder an einer Häuserwand befestigt. 
 
-IMAGE_MISSING
-
-
-
+---
+>***Hinweis:***
+Ein Gehäuse speziell für die senseBox:home befindet sich noch in der Entwicklung. Der hier gezeigte Aufbau ist daher nur ein Beispiel dafür, wie sich die Komponenten anbringen lassen. Beim Aufbau ist auch immer etwas Kreativität gefragt um die Station individuell an den Aufstellungsort anzupassen!
