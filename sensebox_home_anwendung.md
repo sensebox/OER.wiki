@@ -50,10 +50,13 @@ Im Gehäuse werden Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocon
 
 
 ##### 4.1.5 Kabelzugang abdichten
-Als letztes noch Strom- und Netzwerkkabel durch das Bohrloch ins Gehäuse legen und 
-Damit kein Wasser durch die Kabelführung ins Innere des Gehäuses eindringt, muss diese Öffnung abgedichtet werden. Dazu eignet sich Dichtungsmasse oder auch Heißkleber:
+Als letztes noch Strom- und Netzwerkkabel durch das Bohrloch ins Gehäuse legen und anschließen. Damit kein Wasser durch die Kabelführung ins Innere des Gehäuses eindringt, muss diese Öffnung abgedichtet werden. Dazu eignet sich beispielsweise Dichtungsmasse oder auch Heißkleber:
 
-![Thermometer](https://github.com/sensebox/OER/wiki/images_home/tempsen.JPG)
+IMAGE
+
+Das Endergebnis:
+
+![Bausatz](https://github.com/sensebox/OER/wiki/images_home/bausatz.JPG)
 
 ---
 
