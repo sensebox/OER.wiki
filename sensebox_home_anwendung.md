@@ -1,4 +1,5 @@
-
+>***Hinweis:***
+Ein Gehäuse speziell für die senseBox:home befindet sich noch in der Entwicklung. Der hier gezeigte Aufbau ist daher nur ein Beispiel dafür, wie sich die Komponenten anbringen lassen. Beim Aufbau ist auch immer etwas Kreativität gefragt um die Station individuell an den Aufstellungsort anzupassen!
 
 ### 4. Beispielanwendung
 Die Beispielanwendung setzt voraus, dass die senseBox vorher auf der openSenseMap registriert und programmiert wurde ([siehe Schritt 3](https://github.com/sensebox/oer/wiki/sensebox_home_reg)).
@@ -66,6 +67,8 @@ Falls der Stromstecker nach draußen verlängert werden muss, ist unbeding darau
 
 Sucht euch einen Standort für die Station, an dem ihr eure Daten aufnehmen wollt. Im besten Falle sollte dieser Standort exponiert unter freiem Himmel sein. Da die Lage der Station allerdings durch länge der Kabel begrenzt ist, werden die privaten Stationen in der Regel auf einem Balkon oder an einer Häuserwand befestigt. 
 
+IMAGE
+
+Zuerst das Netzwerkkabel mit einem Router verbinden, danach den Strom anschließen.
+
 ---
->***Hinweis:***
-Ein Gehäuse speziell für die senseBox:home befindet sich noch in der Entwicklung. Der hier gezeigte Aufbau ist daher nur ein Beispiel dafür, wie sich die Komponenten anbringen lassen. Beim Aufbau ist auch immer etwas Kreativität gefragt um die Station individuell an den Aufstellungsort anzupassen!
