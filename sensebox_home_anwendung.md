@@ -21,33 +21,34 @@ Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/da
 ##### 4.1.1 Kabelführung bohren
 Durch eine ca. 15mm breite Bohrung im Boden des Gehäuses werden Strom- und Netzwerkkabel gelegt, sowie das lange Verbindungskabel für den HDC1008 Temperatur-/Luftfeuchtesensor:
 
-![bohrung](https://github.com/sensebox/OER/wiki/images_home/bohrung.JPG)
+![bohrung](https://github.com/sensebox/OER/wiki/images_home/bohrung.jpg)
 
 
 ##### 4.1.2 Hauptplatinen festkleben
 Dazu setzen wir im Gehäuse einige Klebepunkte mit dem Heißkleber und drücken die Hauptplatine an, bis der Kleber getrocknet ist:
 
-![ankleben](https://github.com/sensebox/OER/wiki/images_home/ankleben.JPG)
+![ankleben](https://github.com/sensebox/OER/wiki/images_home/ankleben.jpg)
 
 
 ##### 4.1.3 Sensoren befestigen
 Es sollte darauf geachtet werden, dass ***keine Kleberreste*** auf die Oberseite der Sensorplatinen kommt! Beim festkleben der Sensoren reicht schon ein wenig Heißkleber aus:
 
-![kleber](https://github.com/sensebox/OER/wiki/images_home/kleber.JPG)
+![kleber](https://github.com/sensebox/OER/wiki/images_home/kleber.jpg)
 
 Die beiden Lichtsensoren oben auf das sensebox Shield kleben. Die beiden Lichtsensoren sollten "freie Sicht" zum transparenten Deckel haben und nicht von den Kabeln bedeckt werden:
 
-![lichtsensor](https://github.com/sensebox/OER/wiki/images_home/lichtsensor.JPG)
+![lichtsensor](https://github.com/sensebox/OER/wiki/images_home/lichtsensor.jpg)
 
+---
 Luftdrucksensor ebenfalls im Gehäuse mit etwas Heißkleber weiter vorne befestigen: 
 
-![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensoren.JPG)
+![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensoren.jpg)
 
 
 ##### 4.1.4 Temperatursensor anbringen 
 Im Gehäuse werden Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst. Daher muss der HDC1008 außerhalb in einem zweiten Gehäuse angebracht werden, in dem er vor Regen oder Spritzwasser geschützt ist. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen, verbinden es mit dem Sensor welcher in das Gehäuse geklebt wird:
 
-![Thermometer](https://github.com/sensebox/OER/wiki/images_home/tempsen.JPG)
+![Thermometer](https://github.com/sensebox/OER/wiki/images_home/tempsen.jpg)
 
 
 ##### 4.1.5 Kabelzugang abdichten
@@ -57,7 +58,7 @@ IMAGE
 
 Das Endergebnis:
 
-![Bausatz](https://github.com/sensebox/OER/wiki/images_home/bausatz.JPG)
+![Bausatz](https://github.com/sensebox/OER/wiki/images_home/bausatz.jpg)
 
 ---
 
