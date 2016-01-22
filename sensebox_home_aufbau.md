@@ -4,7 +4,7 @@
 
 Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft.
 
-Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter support@sensebox.de.
+Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter sensebox.support@uni-muenster.de.
 
 ####2.1 Arduino Software herunterladen
 >Für einen reibungslosen Ablauf bitte Arduino 1.6.5 oder höher nutzen.

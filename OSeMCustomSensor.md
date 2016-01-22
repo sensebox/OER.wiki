@@ -90,4 +90,4 @@ void loop()
   }
 }
 ```
-Falls ihr ein Ethernet Modul nutzt welches nicht mit der Ethernet Bibliothek kompatibel ist müsst ihr den Sketch entsprechend anpassen. Solltet ihr weitere Fragen dazu haben, könnt ihr euch direkt an unseren Support unter der Adresse support@sensebox.de wenden.
+Falls ihr ein Ethernet Modul nutzt welches nicht mit der Ethernet Bibliothek kompatibel ist müsst ihr den Sketch entsprechend anpassen. Solltet ihr weitere Fragen dazu haben, könnt ihr euch direkt an unseren Support unter der Adresse sensebox.support@uni-muenster.de wenden.
