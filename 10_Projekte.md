@@ -1,0 +1,2 @@
+#Projekte
+In der folgen Sektion werden kurze Projekte vorgestellt, die sich einfach und in einer kurzen Zeitspanne umsetzen lassen. Bei den Projekte wird ein Großteil des Codes vorgegeben, sodass nur wenig eigene Programmierarbeit geleistet werden muss. Für weitere Informationen zur Programmierung oder den Sensoren schau doch einfach in den [Stationen](https://github.com/sensebox/oer/wiki/00a_Die_senseBox_edu) vorbei.

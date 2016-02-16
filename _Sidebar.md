@@ -11,7 +11,7 @@
 * [Station 7:](https://github.com/sensebox/oer/wiki/07_Speichern_auf_SD-Karte_mit_Zeitstempel) Speichern auf SD-Karte
 
 #####[Projekte](https://github.com/senseBox/OER/wiki/10_Projekte)
-* [Datenlogger](https://github.com/sensebox/OERwiki/11_Datenlogger)
+* [Datenlogger](https://github.com/sensebox/OER/wiki/11_Datenlogger)
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
 * [1. Vorbereitung](https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
