@@ -2,9 +2,11 @@
 ###2. Treiber und Softwareinstallation
 >Bei den neusten Versionen unserer Bausätze, die das Genuino Uno Board enthalten ist eine Teiberinstallation (Sektion 2.3) nicht mehr notwendig. Besitzer der Bausätze mit Wattuino Uno Board müssen diesen Schritt jedoch ausführen!
 
+
 Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft.
 
-Wie oben bereits angedeutet, gibt es die senseBox:home mit verschiedenen Microkontroller Boards. Unterhalb im linken Bild ist der Kontroller der neuen Version abgebilden, der Genuino Uno und im rechten Bild das Board der alten Version, der Wattuino Uno.
+Wie oben bereits angedeutet, gibt es die senseBox:home mit verschiedenen Microkontroller Boards. Unterhalb rechts im Bild ist der Kontroller der neuen Version abgebilden, der Genuino Uno, und links im Bild das Board der alten Version, der Wattuino Uno.
+
 
 ![SenseBox Controllers](https://github.com/sensebox/OER/wiki/images_home/controller_boards.jpg)
 
@@ -39,20 +41,11 @@ Setzt nun, wie unten dargestellt, im ersten Dialogfeld den Haken unten und best�
 ![Replace](https://github.com/sensebox/OER/wiki/images_home/07_replace.png)
 
 ####2.3 Treiber Installieren
->Bitte Treiberversion 2.12.06 oder höher installieren!
+>Die Installation der FTDI Teiber ist unter Unix-basierten Betriebssystemen nicht notwendig.
 
+Als letzten Schritt für die Softwareinstallation müssen Windows User einen Treiber installieren. Dies sollte bei vorhandener Internetverbindung automatisch funktionieren (getestet mit Win7/Win8/Win10). Dazu einfach den Microkontroller mit dem USB Kabel mit dem Rechner verbinden und warten bis die Treiber installiert sind. Der Installationsvorgang kann dann bis zu 10 Minuten dauert.
 
-Ladet zum Schluss noch einen aktuellen FTDI Treiber für euer Betriebssystem runter und installiert ihn. Den passenden Treiber findet ihr in einer Tabelle weiter unten auf der Seite:
-
-####[www.ftdichip.com/Drivers/VCP.htm](http://www.ftdichip.com/Drivers/VCP.htm)
-
-![FTDI_Driver](https://github.com/sensebox/OER/wiki/images_home/08_driver.png)
-
-Entpackt die Datei und installiert den Treiber mit einem Doppelklick auf „dpinst-x86.exe“. Falls ihr ein 64 Bit Betriebssystem nutzt, erscheint eine Meldung, woraufhin ihr die Anwendung „dpinst-amd64.exe“ ausführen müsst. Nachdem die Installation fertig ausgeführt wurde sollte folgender Dialog erscheinen:
-
-![Ready](https://github.com/sensebox/OER/wiki/images_home/09_ready.png)
-
-Verbindet die senseBox über das USB-Kabel mit eurem Computer. Wenn ihr die senseBox zum ersten Mal mit dem Computer verbindet müsst ihr kurz warten, bis der Mikrocontroller von Windows erkannt wurde. Das kann unter Umständen ein paar Minuten dauern. Unten rechts in der Taskleiste wird dann eine entsprechende Meldung erscheinen:
+Unten rechts in der Taskleiste wird dann entsprechende Meldung erscheinen, sobald die Installation beendet wurde:
 
 ![Tray](https://github.com/sensebox/OER/wiki/images_home/10_tray.png)
 
@@ -60,6 +53,9 @@ Verbindet die senseBox über das USB-Kabel mit eurem Computer. Wenn ihr die sens
 Weiter geht’s mit den folgenden Schritten:
 
  - Arduino Anwendung starten
+
+Es kann sein, dass nach dem Start eine Meldung über neue Updates erscheint. Fall ihr die Version 1.6.5 oder höher installiert habt, könnt das einfach überspringen.
+
  - Unter Werkzeuge → Board das Arduino Uno auswählen
  - Unter Werkzeuge → COM-Port den entsprechenden Anschluss wählen
 
