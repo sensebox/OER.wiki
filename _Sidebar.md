@@ -10,11 +10,14 @@
 * [Station 6:](https://github.com/sensebox/oer/wiki/06_Experimente_mit_Licht) Experimente mit Licht
 * [Station 7:](https://github.com/sensebox/oer/wiki/07_Speichern_auf_SD-Karte_mit_Zeitstempel) Speichern auf SD-Karte
 
+#####[Projekte](https://github.com/senseBox/OER/wiki/10_Projekte)
+* [Datenlogger](https://github.com/sensebox/OER/wiki/11_Datenlogger)
+
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
-* [1. Vorbereitung] (https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
-* [2. Softwareinstallation] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
-* [3. Onlineaktivierung] (https://github.com/sensebox/oer/wiki/sensebox_home_reg)
-* [4. Beispielanwendung] (https://github.com/sensebox/oer/wiki/sensebox_home_anwendung)
+* [1. Vorbereitung](https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
+* [2. Softwareinstallation](https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
+* [3. Onlineaktivierung](https://github.com/sensebox/oer/wiki/sensebox_home_reg)
+* [4. Beispielanwendung](https://github.com/sensebox/oer/wiki/sensebox_home_anwendung)
 
 ####[openSenseMap](https://github.com/sensebox/oer/wiki/opensensemap)
 * [Einbinden eines eigenen Sensors](https://github.com/sensebox/oer/wiki/OSeMCustomSensor)
