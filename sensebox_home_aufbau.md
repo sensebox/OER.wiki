@@ -1,8 +1,12 @@
 
 ###2. Treiber und Softwareinstallation
->Im Folgenden erläutern wir die Installation am Beispiel von Windows 7.
+>Bei den neusten Versionen unserer Bausätze, die das Genuino Uno Board enthalten ist eine Teiberinstallation (Sektion 2.3) nicht mehr notwendig. Besitzer der Bausätze mit Wattuino Uno Board müssen diesen Schritt jedoch ausführen!
 
 Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft.
+
+Wie oben bereits angedeutet, gibt es die senseBox:home mit verschiedenen Microkontroller Boards. Unterhalb im linken Bild ist der Kontroller der neuen Version abgebilden, der Genuino Uno und im rechten Bild das Board der alten Version, der Wattuino Uno.
+
+| ![Wattuino Uno](https://github.com/sensebox/OER/wiki/images_home/wattuino.jpg) | ![Genuino Uno](https://github.com/sensebox/OER/wiki/images_home/genuino.jpg) |
 
 Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter sensebox.support@uni-muenster.de.
 
@@ -36,6 +40,7 @@ Setzt nun, wie unten dargestellt, im ersten Dialogfeld den Haken unten und best�
 
 ####2.3 Treiber Installieren
 >Bitte Treiberversion 2.12.06 oder höher installieren!
+
 
 Ladet zum Schluss noch einen aktuellen FTDI Treiber für euer Betriebssystem runter und installiert ihn. Den passenden Treiber findet ihr in einer Tabelle weiter unten auf der Seite:
 
