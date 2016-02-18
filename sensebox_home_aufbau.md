@@ -6,7 +6,7 @@ Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software
 
 Wie oben bereits angedeutet, gibt es die senseBox:home mit verschiedenen Microkontroller Boards. Unterhalb im linken Bild ist der Kontroller der neuen Version abgebilden, der Genuino Uno und im rechten Bild das Board der alten Version, der Wattuino Uno.
 
-| ![Wattuino Uno](https://github.com/sensebox/OER/wiki/images_home/wattuino.jpg) | ![Genuino Uno](https://github.com/sensebox/OER/wiki/images_home/genuino.jpg) |
+![SenseBox Controllers](https://github.com/sensebox/OER/wiki/images_home/controller_boards.jpg)
 
 Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support unter sensebox.support@uni-muenster.de.
 
