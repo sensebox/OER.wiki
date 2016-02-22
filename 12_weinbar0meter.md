@@ -15,15 +15,16 @@ In der folgenden kurzen Anleitung wird beschrieben, wie du die Stimmung in der W
 Wir messen die Stimmung im Weinkeller mit den Parametern Helligkeit und Lautstärke. Ist es eher dunkel und eher Laut ist die Stimmung gut. Ansonsten nicht... 
 
 ##Aufbau
+Baue die Schaltung wie folgt auf:
+
 <img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/barOmeter_bb.png"/> 
-![Aufbau_weinbar0meter](https://github.com/sensebox/OER/wiki/images_edu/bar0meter_bb.png)
 
 ##Vorlage
-Die Folgende Code Vorlage beinhaltet alle Bestandteile um Daten auf SD-Karte zu speichern. Nun muss nur das Auslesen des Sensors in die Code-Vorlage integriert werden und schon können die Messwerte gespeichert und ausgelesen werden. 
+Der folgende Code reicht zum Auslesen des Lichtsensors (photocell). 
 
 ```
 /*
-  senseBox Datenlogger Vorlage
+  senseBox Vorlage "weinbarOmeter"
 Das Auslesen der jeweiligen Sensoren muss in der void loop() stattfinden und individuell angepasst werden
 
 */
@@ -47,8 +48,6 @@ void setup() {
 void loop() {
   //read light value
   lightValue = analogRead(photocell);
-  Serial.println(lightValue);
-
   
   if(lightValue > 650 )
   {
@@ -70,5 +69,5 @@ void loop() {
 }
 ```
 
-Das Auslesen des Sensors sollte in der void loop () nach dem öffnen der Datei stattfinden. Die Informationen zum Auslesen der Sensoren finden sich in den Datenblättern und Beispielcodes der Hersteller und müssen individuell angepasst werden. Die jeweiligen Messwerte werden mit dem Befehl ```dataFile.print(Messwert); ``` in eine Zeile der CSV-Datei geschrieben. Der Zusatz ```ln``` erzeugt einen Zeilenumbruch. Über den Befehl ```delay(Mikrosekunden)``` kann das Mess- und Speicherintervall angepasst werden.
+Das Auslesen des Sensors sollte in der void loop() Funktion stattfinden. 
 
