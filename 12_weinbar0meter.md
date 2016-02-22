@@ -24,15 +24,8 @@ Der folgende Code reicht zum Auslesen des Lichtsensors (photocell).
 
 ```
 /*
-  senseBox Vorlage "weinbarOmeter"
-Das Auslesen der jeweiligen Sensoren muss in der void loop() stattfinden und individuell angepasst werden
-
-*/
-
-/*
  * WeinbarOmeter
  */
-
 
 int photocell   = A2;    // select the input pin for the photocell
 int redLedPin   = 12;      // select the pin for the LED
