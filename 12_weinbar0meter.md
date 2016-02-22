@@ -15,7 +15,7 @@ In der folgenden kurzen Anleitung wird beschrieben, wie du die Stimmung in der W
 Wir messen die Stimmung im Weinkeller mit den Parametern Helligkeit und Lautstärke. Ist es eher dunkel und eher Laut ist die Stimmung gut. Ansonsten nicht... 
 
 ##Aufbau
-![Aufbau_weinbar0meter](https://github.com/sensebox/OER/wiki/images_edu/barOmeter_bb.png)
+![Aufbau_weinbar0meter](https://github.com/sensebox/OER/wiki/images_edu/bar0meter_bb.png)
 
 ##Vorlage
 Die Folgende Code Vorlage beinhaltet alle Bestandteile um Daten auf SD-Karte zu speichern. Nun muss nur das Auslesen des Sensors in die Code-Vorlage integriert werden und schon können die Messwerte gespeichert und ausgelesen werden. 
