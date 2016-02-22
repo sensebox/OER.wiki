@@ -71,3 +71,17 @@ void loop() {
 
 Das Auslesen des Sensors sollte in der void loop() Funktion stattfinden. 
 
+Um Dir Informationen aus deinem Programm (z.B. den Wert einer Variable) anzeigen zu lassen, verwendest du den Seriellen Monitor (Button rechts oben in der Arduino IDE).
+Um Ausgaben im Seriellen Monitor zu ermöglichen, musst du folgenden Befehl zur setup Funktion hinzufügen:
+```
+Serial.begin (9600)
+```
+Die Zahl 9600 steht dabei die Schrittgeschwindigkeit (auch Baudrate genannt).
+Zur Ausgabe der Informationen benutzt du in der loop-Funktion die Befehle
+
+```
+Serial.print(Variable);
+Serial.println(Variable);	
+```
+
+Baue eine Ausgabe des Messwertes in Dein Programm ein, damit Du den Schwellenwert für die Helligkeit besser anpassen kannst. 
