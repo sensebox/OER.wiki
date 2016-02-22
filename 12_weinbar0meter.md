@@ -80,8 +80,5 @@ Serial.println(Variable);
 ##Aufgabe 1
 Baue eine Ausgabe des Messwertes in Dein Programm ein, damit Du den Schwellenwert für die Helligkeit besser anpassen kannst. 
 
-***Tipp:*** *Verwende dazu die if-else-Bedingung*
-
 ##Aufgabe 2
-
 Erweitere die Schaltung um ein Mikrofon. Das Mic Breakout ist auch ein analoger Sensor, der genau so angeschlossen wird wie die Photozelle. Passe die If-Else Bedingung um die Abfrage eines ausgelesenen Wertes aus dem Mikrofon an.
