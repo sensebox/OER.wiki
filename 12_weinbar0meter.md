@@ -15,6 +15,7 @@ In der folgenden kurzen Anleitung wird beschrieben, wie du die Stimmung in der W
 Wir messen die Stimmung im Weinkeller mit den Parametern Helligkeit und Lautstärke. Ist es eher dunkel und eher Laut ist die Stimmung gut. Ansonsten nicht... 
 
 ##Aufbau
+<img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/barOmeter_bb.png"/> 
 ![Aufbau_weinbar0meter](https://github.com/sensebox/OER/wiki/images_edu/bar0meter_bb.png)
 
 ##Vorlage
