@@ -1,6 +1,6 @@
 <img src="https://github.com/sensebox/OER/wiki/images_edu/sensebox_logo_neu.png" width="200"/> 
 
-#SD-Datenlogger
+#Weinbar0meter
 
 In der folgenden kurzen Anleitung wird beschrieben, wie du die Stimmung in der Weinbar messen kannst.
 
