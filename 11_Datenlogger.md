@@ -134,7 +134,7 @@ void loop() {
   }
   delay(1000); //Intervall des Speichern und Auslesen
 }
-
+```
 
 ## Messgerät zur Erfassung der Temperatur, Luftfeuchtigkeit und Luftdruck
 
