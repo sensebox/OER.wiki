@@ -134,3 +134,8 @@ void loop() {
   }
   delay(1000); //Intervall des Speichern und Auslesen
 }
+
+
+## Messgerät zur Erfassung der Temperatur, Luftfeuchtigkeit und Luftdruck
+
+Bei diesem Messgerät werden die Temperatur, Luftfeuchtigkeit und der Luftdruck als CSV-Datei auf SD-Karte gespeichert. Die Sensoren werden über I2C mit dem Arduino verbunden. Der Code befindet sich zum Download [Hier](https://github.com/sensebox/OER/blob/master/senseBox_edu/Beispiele/senseBox_Datenlogger_T_H_P.ino?raw=true)
