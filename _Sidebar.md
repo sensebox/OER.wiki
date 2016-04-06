@@ -12,6 +12,8 @@
 
 #####[Projekte](https://github.com/senseBox/OER/wiki/10_Projekte)
 * [Datenlogger](https://github.com/sensebox/OER/wiki/11_Datenlogger)
+* [Wein-bar0meter](https://github.com/sensebox/OER/wiki/12_weinbar0meter)
+
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
 * [1. Vorbereitung](https://github.com/sensebox/oer/wiki/sensebox_home_inventar)
