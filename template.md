@@ -47,3 +47,8 @@ Beschreibung der Sensorregistrierung
 Wo wurde die Station aufgestellt?
 
 Foto einfügen
+
+## Contact
+Autor
+Email
+Datum
