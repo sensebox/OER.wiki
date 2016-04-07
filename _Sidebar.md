@@ -12,8 +12,8 @@
 
 #####[Projekte](https://github.com/senseBox/OER/wiki/10_Projekte)
 * [Dokumentvorlage](https://github.com/sensebox/OER/wiki/template) 
-<!--  * [Datenlogger](https://github.com/sensebox/OER/wiki/11_Datenlogger)
-* [Wein-bar0meter](https://github.com/sensebox/OER/wiki/12_weinbar0meter) -->
+* [Datenlogger](https://github.com/sensebox/OER/wiki/11_Datenlogger)
+* [Wein-bar0meter](https://github.com/sensebox/OER/wiki/12_weinbar0meter)
 
 
 ####[senseBox:home](https://github.com/sensebox/oer/wiki/senseBox_home)
