@@ -48,7 +48,7 @@ Wo wurde die Station aufgestellt?
 
 Foto einfügen
 
-## Contact
+## Kontakt
 Autor
 Email
 Datum
