@@ -17,7 +17,7 @@ Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Supp
 
 Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Dateien von der Arduino Homepage herunter:
 
-####[www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)
+####[--> www.arduino.cc/en/main/software <--](https://www.arduino.cc/en/main/software)
 
 ![Arduino_DL](https://github.com/sensebox/OER/wiki/images_home/03_arduino-dl.png)
 
@@ -30,7 +30,7 @@ Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei
 ####2.2 Arduino Erweiterungen installieren
 Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter:
 
-####[SenseBox Downloads](https://github.com/sensebox/oer/wiki/Downloads)
+####[--> SenseBox Downloads <--](https://github.com/sensebox/oer/wiki/Downloads)
 
 Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem Verzeichnis in den Arduino Ordner. Wenn ihr gefragt werdet ob bestehende Dateien ersetzt werden sollen, folgt den Anweisungen unten auf der Seite.
 
@@ -39,6 +39,10 @@ Integriert nun die beiden Ordner „examples“ und „libraries“ aus dem Verz
 Setzt nun, wie unten dargestellt, im ersten Dialogfeld den Haken unten und bestätigt mit „Ja“. Daraufhin öffnet sich ein neues Fenster, in dem ihr wieder den Haken setzt, und „Kopieren und ersetzen“ auswählt.
 
 ![Replace](https://github.com/sensebox/OER/wiki/images_home/07_replace.png)
+
+Die folgende Animation zeigt den Kopiervorgang noch einmal im Detail:
+
+![Libraries Installieren](https://github.com/sensebox/OER/wiki/images_home/lib_install.gif)
 
 ####2.3 Treiber Installieren
 >Die Installation der FTDI Teiber ist unter Unix-basierten Betriebssystemen nicht notwendig.
