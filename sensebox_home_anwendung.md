@@ -22,8 +22,8 @@ Für unseren Testaufbau benutzen wir [dieses Gehäuse](http://www.farnell.com/da
 Durch eine ca. 15mm breite Bohrung im Boden des Gehäuses werden Strom- und Netzwerkkabel gelegt, sowie das lange Verbindungskabel für den HDC1008 Temperatur-/Luftfeuchtesensor:
 
 | | |
-|-|-|
-|![bohrung 1](/images_home/bohrung_1.jpg) | ![bohrung 2](/images_home/bohrung_2.jpg)|
+|---|---|
+|![bohrung 1](https://github.com/sensebox/OER/wiki/images_home/bohrung_1.jpg) | ![bohrung 2](https://github.com/sensebox/OER/wiki/images_home/bohrung_2.jpg)|
 
 
 ##### 4.1.2 Hauptplatinen festkleben
@@ -40,14 +40,14 @@ Es sollte darauf geachtet werden, dass ***keine Kleberreste*** auf die Oberseite
 Die beiden Lichtsensoren oben auf das sensebox Shield kleben. Die beiden Lichtsensoren sollten "freie Sicht" zum transparenten Deckel haben und nicht von den Kabeln bedeckt werden.
 
 | | |
-|-|-|
+|---|---|
 | ![Sensor ankleben 1](https://github.com/sensebox/OER/wiki/images_home/sensor_ankleben_1.jpg) | ![Sensor ankleben 2](https://github.com/sensebox/OER/wiki/images_home/sensor_ankleben_2.jpg) |
 
 ---
 Luftdrucksensor ebenfalls im Gehäuse mit etwas Heißkleber weiter vorne befestigen:
 
 | | |
-|-|-|
+|---|---|
 | ![Luftdruck ankleben 1](https://github.com/sensebox/OER/wiki/images_home/luftdruck_ankleben_1.jpg) | ![Luftdruck ankleben 2](https://github.com/sensebox/OER/wiki/images_home/luftdruck_ankleben_2.jpg) |
 
 
@@ -61,7 +61,7 @@ Im Gehäuse werden Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocon
 Um die senseBox mit Strom zu versorgen, kann ein Power over Ethernet Adapter verwendet werden. Dieser wird an den Netzwerk- und Stromanschluss der Hauptplatinen angeschlossen. Danach kann das Ethernetkabel durch das Bohrloch geführt und in den Adapter gesteckt werden.
 
 | | |
-|-|-|
+|---|---|
 | ![Power over Ethernet 1](https://github.com/sensebox/OER/wiki/images_home/POE_1.jpg) | ![Power over Ethernet 2](https://github.com/sensebox/OER/wiki/images_home/POE_2.jpg) |
 
 Nun kann das Gehäuse verschlossen werden.
