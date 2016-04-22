@@ -24,7 +24,7 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 **Grundausstattung mit vier Sensoren:**
 
-![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_sensoren.jpg)
+![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_alles.jpg)
 
 |Sensor|Beschreibung|
 |---|---|
@@ -45,7 +45,7 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 **Gesamtüberblick:**
 
-![Alles](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_alles.jpg)
+![Alles](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_platinen.jpg)
 
 #### 1.1.2 NICHT im Lieferumgfang enthalten
 
