@@ -14,7 +14,7 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 **Basisstation bestehend aus drei Platinen:**
 
-![Platinen](/images_home/sensebox_home_platinen.jpg)
+![Platinen](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_platinen.jpg)
 
 |Platine|Beschreibung|
 |---|---|
@@ -24,7 +24,7 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 **Grundausstattung mit vier Sensoren:**
 
-![Sensoren](/images_home/sensebox_home_sensoren.jpg)
+![Sensoren](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_sensoren.jpg)
 
 |Sensor|Beschreibung|
 |---|---|
@@ -45,7 +45,7 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 **Gesamtüberblick:**
 
-![Alles](/images_home/sensebox_home_alles.jpg)
+![Alles](https://github.com/sensebox/OER/wiki/images_home/sensebox_home_alles.jpg)
 
 #### 1.1.2 NICHT im Lieferumgfang enthalten
 

@@ -29,7 +29,7 @@ Durch eine ca. 15mm breite Bohrung im Boden des Gehäuses werden Strom- und Netz
 ##### 4.1.2 Hauptplatinen festkleben
 Dazu setzen wir im Gehäuse einige Klebepunkte mit dem Heißkleber und drücken die Hauptplatine an, bis der Kleber getrocknet ist:
 
-![ankleben](/images_home/angeklebt.jpg)
+![ankleben](https://github.com/sensebox/OER/wiki/images_home/angeklebt.jpg)
 
 
 ##### 4.1.3 Sensoren befestigen
@@ -41,20 +41,20 @@ Die beiden Lichtsensoren oben auf das sensebox Shield kleben. Die beiden Lichtse
 
 | | |
 |-|-|
-| ![Sensor ankleben 1](/images_home/sensor_ankleben_1.jpg) | ![Sensor ankleben 2](/images_home/sensor_ankleben_2.jpg) |
+| ![Sensor ankleben 1](https://github.com/sensebox/OER/wiki/images_home/sensor_ankleben_1.jpg) | ![Sensor ankleben 2](https://github.com/sensebox/OER/wiki/images_home/sensor_ankleben_2.jpg) |
 
 ---
 Luftdrucksensor ebenfalls im Gehäuse mit etwas Heißkleber weiter vorne befestigen:
 
 | | |
 |-|-|
-| ![Luftdruck ankleben 1](/images_home/luftdruck_ankleben_1.jpg) | ![Luftdruck ankleben 2](/images_home/luftdruck_ankleben_2.jpg) |
+| ![Luftdruck ankleben 1](https://github.com/sensebox/OER/wiki/images_home/luftdruck_ankleben_1.jpg) | ![Luftdruck ankleben 2](https://github.com/sensebox/OER/wiki/images_home/luftdruck_ankleben_2.jpg) |
 
 
 ##### 4.1.4 Temperatursensor anbringen
 Im Gehäuse werden Temperatur und Luftfeuchte durch die Eigenwärme des Mikrocontrollers beeinflusst. Daher muss der HDC1008 außerhalb in einem zweiten Gehäuse angebracht werden, in dem er vor Regen oder Spritzwasser geschützt ist. Dazu führen wir das lange Sensor-Verbindungskabel durch die Bohrung nach außen und verbinden es mit dem Sensor.
 
-![Thermometer](/images_home/temp_aussen.jpg)
+![Thermometer](https://github.com/sensebox/OER/wiki/images_home/temp_aussen.jpg)
 
 
 ##### 4.1.5 Strom- und Netzwerkanschluss
@@ -62,26 +62,26 @@ Um die senseBox mit Strom zu versorgen, kann ein Power over Ethernet Adapter ver
 
 | | |
 |-|-|
-| ![Power over Ethernet 1](/images_home/POE_1.jpg) | ![Power over Ethernet 2](/images_home/POE_2.jpg) |
+| ![Power over Ethernet 1](https://github.com/sensebox/OER/wiki/images_home/POE_1.jpg) | ![Power over Ethernet 2](https://github.com/sensebox/OER/wiki/images_home/POE_2.jpg) |
 
 Nun kann das Gehäuse verschlossen werden.
 
 ##### 4.1.6 Temperatursensorgehäuse
 Damit der Temperatur- und Luftfeuchtesensor durch Regen und Schmutz geschützt ist, wird er in einem eigenen Gehäuse untergebracht. Dazu den Sensor einfach in das Gehäuse schieben und danach die Klappe aufschieben.
 
-![Temperatursensorgehäuse](/images_home/temp_gehaeuse.jpg)
+![Temperatursensorgehäuse](https://github.com/sensebox/OER/wiki/images_home/temp_gehaeuse.jpg)
 
 Das Gehäuse kann danach etwa mit Heißkleber an das ursprüngliche Gehäuse geklebt werden.
 
 ##### 4.1.7 Kabelzugang abdichten
 Damit kein Wasser durch die Kabelführung ins Innere des Gehäuses eindringt, muss diese Öffnung abgedichtet werden. Dazu eignet sich beispielsweise Dichtungsmasse oder auch Heißkleber:
 
-![Abdichten](/images_home/abdichten.jpg)
+![Abdichten](https://github.com/sensebox/OER/wiki/images_home/abdichten.jpg)
 
 ##### Das Endergebnis:
 Zuletzt noch den zweiten Power over Ethernet Adapter mit dem Ende des Ethernetkabels verbinden.
 
-![Bausatz](/images_home/endergebnis.jpg)
+![Bausatz](https://github.com/sensebox/OER/wiki/images_home/endergebnis.jpg)
 
 ---
 
@@ -91,7 +91,7 @@ Falls der Stromstecker nach draußen verlängert werden muss, ist unbeding darau
 
 Sucht euch einen Standort für die Station, an dem ihr eure Daten aufnehmen wollt. Im besten Falle sollte dieser Standort exponiert unter freiem Himmel sein. Da die Lage der Station allerdings durch länge der Kabel begrenzt ist, werden die privaten Stationen in der Regel auf einem Balkon oder an einer Häuserwand befestigt.
 
-![Bausatz](/images_home/mario_sensebox.jpeg)
+![Bausatz](https://github.com/sensebox/OER/wiki/images_home/mario_sensebox.jpeg)
 
 Zuerst das Netzwerkkabel mit einem Router verbinden, danach den Strom anschließen.
 
