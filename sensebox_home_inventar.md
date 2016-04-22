@@ -14,19 +14,27 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 
 **Basisstation bestehend aus drei Platinen:**
 
-- Zu unterst der Mikrocontroller Wattuino Uno, der die angeschlossenen Sensoren ausließt und die Messungen ins Internet überträgt
-- Das W5500 Ethernet Shield in der Mitte ist eine Netzwerkkarte und wird für die Internetverbindung benötigt
-- Ganz oben in grün ist unser SenseBox Shield, an dem die Sensoren angeschlossen werden
+![Platinen](/images_home/sensebox_home_platinen.jpg)
+
+|Platine|Beschreibung|
+|---|---|
+|Genuino Uno|Liest die angeschlossenen Sensoren aus und überträgt die Messungen ins Internet|
+|W5500 Ethernet Shield|Ist für die Internetverbindung zuständig|
+|senseBox Shield|Hier werden die Sensoren angeschlossen|
 
 **Grundausstattung mit vier Sensoren:**
- 
-- Kombiniertes Thermo- und Hygrometer HDC1008 – Temperatur in Grad Celsius (°C) und relative Luftfeuchte in Prozent (%)
-- Barometer BMP280 – Luftdruck in Pascal (pa)
-- Luxmeter TSL45315 – Beleuchtungsstärke des sichtbaren Lichts in Lux (lx)
-- UV-Lichtsensor VEML6070 – Intensität der ultravioletten Strahlung in Mikrowatt pro Quadratzentimeter (μW/cm2)
+
+![Sensoren](/images_home/sensebox_home_sensoren.jpg)
+
+|Sensor|Beschreibung|
+|---|---|
+|HDC1008|Temperatur in Grad Celsius (°C) und relative Luftfeuchte in Prozent (%)|
+|BMP280|Luftdruck in Pascal (pa)|
+|TSL45315|Beleuchtungsstärke des sichtbaren Lichts in Lux (lx)|
+|VEML6070|Intensität der ultravioletten Strahlung in Mikrowatt pro Quadratcentimeter (μW/cm2)
 
 **Anschlusskabel für Sensoren und USB-Verbindung**
- 
+
 - 1x USB-Kabel für den Anschluss des Mikrocontrollers an den Computer
 - 1x langes Verbindungskabel für kombiniertes Thermo- bzw. Hygrometer
 - 3x kurzes Verbindungskabel für Barometer, Luxmeter und UV-Lichtsensor
@@ -34,6 +42,10 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 **Netzteil**
 
 - 9V Netzteil (670mA)
+
+**Gesamtüberblick:**
+
+![Alles](/images_home/sensebox_home_alles.jpg)
 
 #### 1.1.2 NICHT im Lieferumgfang enthalten
 
@@ -44,7 +56,7 @@ Bevor es los geht solltet ihr überprüfen ob alle Bauteile vorhanden sind.
 ---
 
 ### 1.2 Aufbau der SenseBox
-Hier wird in nur wenigen Schritten eure Messstation zusammengebaut. 
+Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
 
 > Die senseBox wird entweder über das USB-Kabel oder über das Netzteil mit Strom versorgt. Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
 
