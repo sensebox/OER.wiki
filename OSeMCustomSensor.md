@@ -1,6 +1,9 @@
 ## Manuelle konfiguration eines Sensors auf der OSeM
 
-In dieser Anleitung wird beispielhaft die Anbindung eines SHT15 Sensors in das OSeM Netzwerk beschrieben. Für die Datenverarbeitung bzw. -übertragung nutzen wir ein Arduino Uno  mit Arduino Ethernet Shield. Die REST Schnittstelle bietet aber auch jeder anderen programmierbaren und mit dem Internet verbundenen Messstation die Möglichkeit, Messungen auf der OSeM zu veröffentlichen und zu teilen.
+In dieser Anleitung wird die Anbindung eines beliebigen Arduino-kompatiblen Sensors in das OSeM Netzwerk beschrieben.
+Beispielhaft wird hier der Sensor SHT15 für Temperatur und Luftfeuchte verwendet, welcher **nicht im Lieferumfang  der Sensebox** ist. Die manuelle Einbindung anderer Sensoren läuft analog ab, nur muss die passende Bibliothek verwendet werden.
+
+Für die Datenverarbeitung bzw. -übertragung nutzen wir ein Arduino Uno  mit Arduino Ethernet Shield. Die REST Schnittstelle bietet aber auch jeder anderen programmierbaren und mit dem Internet verbundenen Messstation die Möglichkeit, Messungen auf der OSeM zu veröffentlichen und zu teilen.
 
 ### Komponenten in der Übersicht
 * Arduino Uno R3
