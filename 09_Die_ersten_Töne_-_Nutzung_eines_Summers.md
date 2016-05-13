@@ -6,7 +6,7 @@
 Bis jetzt ist unsere SenseBox noch recht schweigsam, aber das wollen wir in dieser Station ändern. 
 
 ## Ziele der Station
-In einem ersten Schritt wollen wir den Summer zum piepen bringen. In einem zweiten Schritt wollen wir die Lautstärke des Summers verändern und in einem dritten Schritt soll der Summer eine kurze Melodie abspielen. Während die ersten beiden Ziele recht schnell ereicht werden, ist der dritte Teil ein kleines bisschen kniffeliger.   
+In einem ersten Schritt wollen wir den Summer zum Piepen bringen. In einem zweiten Schritt wollen wir die Lautstärke des Summers verändern und in einem dritten Schritt soll der Summer eine kurze Melodie abspielen. Während die ersten beiden Ziele recht schnell erreicht werden, ist der dritte Teil ein kleines bisschen kniffeliger.   
 
 ## Materialien
 * Summer
@@ -14,16 +14,16 @@ In einem ersten Schritt wollen wir den Summer zum piepen bringen. In einem zweit
 
 ## Grundlagen 
 
-Ein Summer oder Piezo ist ein Bauteil, welches elektrische Signale in Töne umwandelt. Die Lautstärke beträgt bis zu 80dB. Der Summer hat zwei Pinne, mit denen er auf das Steckboard gesteckt werden kann. Die Betribsspannung des Summers liegt zwischen 1V und 12V, wobei er bis zu 19 mA verbraucht. Wie bei der LED kann der Strom nur in eine Richtung fließen. Der  kürzer Pinn muss mit Ground (GND) verbunden werden und der längere mit einer Spannungsquelle.
+Ein Summer oder Piezo ist ein Bauteil, welches elektrische Signale in Töne umwandelt. Die Lautstärke beträgt bis zu 80dB. Der Summer hat zwei Pinne, mit denen er auf das Steckboard gesteckt werden kann. Die Betriebsspannung des Summers liegt zwischen 1V und 12V, wobei er bis zu 19 mA verbraucht. Wie bei der LED kann der Strom nur in eine Richtung fließen. Der  kürzer Pinn muss mit Ground (GND) verbunden werden und der längere mit einer Spannungsquelle.
 
 Das Potentiometer ist ein elektrisches Bauelement dessen Widerstandswert sich stufenlos einstellen lässt. Über einen Widerstandskörper wird der sogenannte Schleifer bewegt. Die Position des Schleifers bestimmten den Widerstand. Gewöhnlich hat Potentiometer drei Anschlüsse. Zwei für den Widerstand und einen dritten für den Abgriff. Unser Potentiometer hat einen maximalen Widerstand von 10k Ohm.
 
-***Achtung!*** *Kleine Potentiometer sind nur für einen relativ geringen Stromfluss konstruiert. Für die elektrischen Bauteile in der SenseBox reicht das Potentiometer aus, doch wenn du Bauteile mit einer größeren Stromaufnahme anschließen möchtest (z.B einen Servomotor) benötigst du ein größeres Potetiometer.*
+***Achtung!*** *Kleine Potentiometer sind nur für einen relativ geringen Stromfluss konstruiert. Für die elektrischen Bauteile in der SenseBox reicht das Potentiometer aus, doch wenn du Bauteile mit einer größeren Stromaufnahme anschließen möchtest (z.B einen Servomotor) benötigst du ein größeres Potentiometer.*
 
 
 ## Aufbau
 ### Schritt 1:
-Der Summer hat zwei Pinne, mit denen er auf das Steckboard gesteckt werden kann. Wie bei der LED muss der kürzer Pinn mit Ground (GND) verbunden werden und der längere mit einer Spannungsquelle in unserem Fall dem 5 Volt Ausgang des Arduinos.  
+Der Summer hat zwei Pinne, mit denen er auf das Steckboard gesteckt werden kann. Wie bei der LED muss der kürzer Pin mit Ground (GND) verbunden werden und der längere mit einer Spannungsquelle in unserem Fall dem 5 Volt Ausgang des Arduinos.  
 Wenn ihr den Stromkreis wie in der Grafik steckt und den Arduino mit dem Netzteil verbindet, sollte der Summer  einen lauten Dauerton erzeugen. Damit haben wir unsere erste Aufgabe bereits erledigt. 
 
 <img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/station_9_buzzer_simple.png" width="400"/> 
@@ -34,7 +34,7 @@ Verbinde dazu den 5V Ausgang des Arduinos mit dem Potentiometer und dieses mit d
 
 <img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/station_9_buzzer.png" width="400"/> 
 
-**Tipp:** Falls ihr ein paar Informationen zur Funktionsweise eines Potenziometers lesen möchtet, schaut euch den Eintrag im Glossar an. 
+**Tipp:** Falls ihr ein paar Informationen zur Funktionsweise eines Potentiometers lesen möchtet, schaut euch den Eintrag im Glossar an. 
 
 **Idee:** Falls du nicht jedes Mal das Kabel ziehen willst um den Summer aus zu schalten, kannst du noch einen Drucktaster einbauen. Wie das geht, siehst du in Station 2. 
 
@@ -138,4 +138,4 @@ void loop() {
 }
  ```
 
-**Idee:** Falls ihr für eure Melodie höhere oder tiefere Töne benötigt, so könnt ihr euch diese wie im Beispiel definieren. Wie viel Hertz ein Ton hat könnt ihr [HIER](http://www.phy.mtu.edu/~suits/notefreqs.html) nachschauen. Diesen Wert müsst ihr dann mit einem Antiproportionalen Dreisatz umrechnen. Aber Achtung! Zwei Variablen im Programm dürfen nicht den gleichen Namen haben!
+**Idee:** Falls ihr für eure Melodie höhere oder tiefere Töne benötigt, so könnt ihr euch diese wie im Beispiel definieren. Wie viel Hertz ein Ton hat könnt ihr [HIER](http://www.phy.mtu.edu/~suits/notefreqs.html) nachschauen. Diesen Wert müsst ihr dann mit einem anti proportionalen Dreisatz umrechnen. Aber Achtung! Zwei Variablen im Programm dürfen nicht den gleichen Namen haben!
