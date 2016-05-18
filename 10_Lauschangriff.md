@@ -86,4 +86,4 @@ Und wenn du hinein pustest?
 
 ## Aufgabe 2
 
-Bau eine Geräuschampel mit drei LED's im leisen Raum grün leuchtet, bei Zimmerlautstärke orange und bei Lärm rot.
+Bau eine Geräuschampel mit drei LED's, welche in einem leisen Raum grün leuchtet, bei Zimmerlautstärke orange und bei Lärm rot.
