@@ -1,15 +1,19 @@
 <img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/sensebox_logo_neu.png" width="200"/>
 
-#Die senseBox:edu
+# Die senseBox:edu
 
-Die SenseBox:edu ist ein Werkzeugkasten, der Schülerinnen und Schülern sowie Nachwuchsforscherinnen und -forschern das Programmieren spielerisch und greifbar vermitteln soll. Dazu werden einfache Schaltungen aufgebaut, die mit Hilfe eines Mikrokontrollers programmiert und gesteuert werden. Die verwendeten Mikrokontroller basieren auf der einsteigerfreundlichen Arduino Plattform, die mit einer C-ähnlichen Sprache über eine simple Programmieroberfläche (Abkürzung IDE, engl. für Integrated Development Environment) gesteuert werden. Zusammen mit dieser Anleitung und dem Bauteilsortiment vermittelt die SenseBox Edu einen praxisnahen Einstieg in die Programmierung sowie eine schrittweise Einführung zur Gestaltung eigener Technikprojekte aus den Bereichen Geoinformatik, Sensorik und Photonik. Wie zum Beispiel Projekte zur Thematik Zukunftsstadt.
+Die senseBox:edu ist ein Werkzeugkasten, der Schülerinnen und Schülern sowie Nachwuchsforscherinnen und -forschern das Programmieren spielerisch und greifbar vermitteln soll.
+Dazu werden einfache Schaltungen aufgebaut, die mit Hilfe eines Mikrokontrollers programmiert und gesteuert werden.
+Die verwendeten Mikrokontroller basieren auf der einsteigerfreundlichen Arduino Plattform, die mit einer C-ähnlichen Sprache über eine simple Programmieroberfläche (Abkürzung IDE, engl. für Integrated Development Environment) gesteuert werden.
+Zusammen mit dieser Anleitung und dem Bauteilsortiment vermittelt die SenseBox Edu einen praxisnahen Einstieg in die Programmierung sowie eine schrittweise Einführung zur Gestaltung eigener Technikprojekte aus den Bereichen Geoinformatik, Sensorik und Photonik.
+Wie zum Beispiel Projekte zur Thematik Zukunftsstadt.
 
-##Inhalt der Kiste
+## Inhalt der Kiste
 
 <img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Kisteninhalt.png/"/>
 
 1. **Basisstation:**
-    Die Grundlage für unsere Experimente bildet die Basisstation. Sie besteht aus einem Arduino Uno Mikrokontroller, dem senseBox Shield und einem Steckbrett. Letzteres besteht aus jeweils zwei vertikalen Reihen für die Plus- und Minusanschlüsse sowie zweimal 30 horizontalen Reihen mit je fünf Bohrungen, die mit a bis e bzw. f bis j beschriftet sind. Die Plus- und Minusanschlüsse sowie die fünf horizontalen Bohrungen einer Reihe sind, wie unten dargestellt, leitend miteinander verbunden.
+    Die Grundlage für unsere Experimente bildet die Basisstation. Sie besteht aus einem Arduino Uno Mikrokontroller, dem senseBox Shield und einem Steckbrett. Letzteres besteht aus jeweils zwei vertikalen Reihen für die Plus- und Minusanschlüsse sowie zweimal 30 horizontalen Reihen mit je fünf Bohrungen, die mit `a` bis `e` bzw. `f` bis `j` beschriftet sind. Die Plus- und Minusanschlüsse sowie die fünf horizontalen Bohrungen einer Reihe sind, wie unten dargestellt, leitend miteinander verbunden.
 
     <center><img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/Breadboard.png" width="300"></center>
 
