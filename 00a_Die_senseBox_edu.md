@@ -32,14 +32,14 @@ Hier haben wir Sensoren und andere Komponenten zusammengestellt, die für deine 
 	* Leuchtdioden (Abküzung LED, engl. für Light-Emitting Diode)
 	* Druckknöpfe
 	* 470 Ω und 10 kΩ Widerstände
-	* RGB-LED
+	* RGB-LED (BL-L515)
 	* Lichtabhängiger Widerstand (Abkürzung LDR.engl. für Light-Dependant Resistor)
 	* Potentiometer
-	* Mikrofon
+	* Mikrofon (CEM-C9745JAD462P2.54R)
 	* Summer
 	* Kombinierter Temperatur- und Luftfeuchtigkeitssensor (HDC 1008)
 	* Luftdrucksensor (BMP 280)
-	* Infrator-Distanzsensor (GP2YA60)
+	* Infrarot-Distanzsensor (GP2YA)
 	* Ultraschall-Distanzsensor (HC-SR04)
 	* Lichtsensor (TSL 45315)
 	* UV-Sensor (VEML6070)
