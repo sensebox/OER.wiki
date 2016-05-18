@@ -4,7 +4,7 @@
 Um Veränderungen von Umweltphänomenen bestimmen zu können, müssen Zeitreihen betrachtet werden. Erst wenn die Entwicklung über die Zeit betrachtet wird, lassen sich Rückschlüsse auf die Umgebung ziehen, aber auch Vorhersagen machen. 
 
 ## Ziele der Station
-Diese Station soll Dir alle Grundlagen vermitteln um deinen eigenen Datenlogger zu bauen.
+Diese Station soll dir alle Grundlagen vermitteln um deinen eigenen Datenlogger zu bauen.
 
 ## Materialien
 
@@ -14,14 +14,14 @@ Diese Station soll Dir alle Grundlagen vermitteln um deinen eigenen Datenlogger 
 
 ## Grundlagen
 Auf dem senseBox Shield befinden sich neben allerlei Anschlüssen eine Batteriehalterung und ein Kartenslot für eine microSD-Karte. Die Batterie ist an eine interne Uhr (Abkürzung RTC, engl. für Real Time Clock) angeschlossen und wird dazu benötigt, Messungen mit korrektem Zeitstempel auf in eine Datei auf der SD-Karte zu speichern.
-Um die RTC nutzen zu können, musst du die `RV-8523` Bibliothek herunterladen, und wie in Station 5 beschrieben in die Arduino IDE einbinden. Danach wird sie wie gehabt über die Direktive #include geladen und mit dem folgenden Aufruf angelegt:
+Um die RTC nutzen zu können, musst du die `RV-8523` Bibliothek herunterladen ([hier](https://github.com/sensebox/OER/raw/master/Libraries/senseBox_Libraries.zip) im zip-Bundle), und wie in Station 5 beschrieben in die Arduino IDE einbinden. Danach wird sie wie gehabt über die Direktive #include geladen und mit dem folgenden Aufruf angelegt:
 
 ```
 #include <RV8523.h> 
 RV8523 rtc;
 ```
 
-In der setup() Funktion muss bei ihrer ersten Nutzung einmal die Uhrzeit auf RTC gesetzt, und dann gestartet werden:
+In der `setup()` Funktion muss bei ihrer ersten Nutzung einmal die Uhrzeit der RTC gesetzt, und dann gestartet werden:
 
 ```
 rtc.set(0, 0, 8, 20, 4, 2015); //08:00:00 20.04.2015 
