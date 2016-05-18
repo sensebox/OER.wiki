@@ -44,15 +44,15 @@ In der setup-Funktion musst du dann die SD-Funktion über den Datenpin aktiveren
 
 ```
 SD.begin(chipSelect);
-File dataFile = SD.open ("Data.csv", FILE_WRITE); 
+File dataFile = SD.open("Data.csv", FILE_WRITE); 
 ```
 
 Auf dem so erzeugten dataFile, kannst du, ähnlich wie beim seriellen Monitor, die Funktion print() anwenden, um die Daten in die Datei zu schreiben. Wichtig dabei ist, dass vorher die Datei vorher geöffnet, und nach dem Schreibvorgang wieder geschlossen wird.
 
 ```
-dataFile = SD.open ("Data.csv", FILE_WRITE);
-dataFile.print (“SenseBox rocks schools!”);
-dataFile.close();}
+dataFile = SD.open("Data.csv", FILE_WRITE);
+dataFile.print(“SenseBox rocks schools!”);
+dataFile.close();
 ```
 
 ##Aufgabe 2
