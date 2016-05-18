@@ -49,11 +49,11 @@ int chipSelect = 4;
 File dataFile;
 ```
 
-In der setup-Funktion musst du dann die SD-Funktion über den Datenpin aktiveren, sowie eine `csv`-Datei anlegen, in die deine Messungen gespeichert werden:
+In der setup-Funktion musst du dann die SD-Funktion über den Datenpin aktiveren:
 
 ```
 SD.begin(chipSelect);
-dataFile = SD.open("Data.csv", FILE_WRITE); 
+
 ```
 
 Auf dem so erzeugten dataFile, kannst du, ähnlich wie beim seriellen Monitor, die Funktion `print()` anwenden, um die Daten in die Datei zu schreiben. Wichtig dabei ist, dass vorher die Datei vorher geöffnet, und nach dem Schreibvorgang wieder geschlossen wird.
