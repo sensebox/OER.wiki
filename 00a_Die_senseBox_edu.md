@@ -33,7 +33,7 @@ Neben dem bereits erwähnten USB Kabel, beinhaltet das Sortiment noch ein Verbin
 
 6. **Sensoren und Kleinteile:**
     Hier haben wir Sensoren und andere Komponenten zusammengestellt, die für deine Experimente notwendig sind. Das Kleinteilset beinhaltet die folgenden Teile:
-	* Leuchtdioden (Abküzung LED, engl. für Light-Emitting Diode)
+	* Leuchtdioden (Abkürzung LED, engl. für Light-Emitting Diode)
 	* Druckknöpfe
 	* 470 Ω und 10 kΩ Widerstände
 	* RGB-LED (BL-L515)
