@@ -1,6 +1,6 @@
 
 ###2. Treiber und Softwareinstallation
->Bei den neusten Versionen unserer Bausätze, die das Genuino Uno Board enthalten ist eine Teiberinstallation (Sektion 2.3) nicht mehr notwendig. Besitzer der Bausätze mit Wattuino Uno Board müssen diesen Schritt jedoch ausführen!
+>Bei den neusten Versionen unserer Bausätze welche das Genuino Uno Board enthalten, ist eine Treiberinstallation (Abschnitt 2.3) nicht mehr notwendig. Besitzer der Bausätze mit Wattuino Uno Board müssen diesen Schritt jedoch ausführen!
 
 
 Bevor die senseBox aktiviert werden kann, müsst ihr Treiber sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam einen Testlauf durchzuführen, um zu überprüfen ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft.
