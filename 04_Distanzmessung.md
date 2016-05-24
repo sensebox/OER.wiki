@@ -22,9 +22,9 @@ Die zweite Methode eine Distanz mit Hilfe elektronischer Sensoren zu messen, ist
 ## Aufgabe 1
 Baue die oben abgebildete Schaltung nach und schreibe einen Sketch, der Dir die Entfernungen von Objekten anzeigen kann.
 
-***Tipp:*** *Der in der SenseBox verwendete Infrarot Distanzmesser gibt ein analoges Signal aus und kann nur Distanzen zw. 10 und 80cm messen. Der gemessene Wert kann mit einer Formel in die Distanz in Zentimetern umgerechnet werden:
+***Tipp:*** *Der in der SenseBox verwendete Infrarot Distanzmesser gibt ein analoges Signal aus und kann nur Distanzen zw. 10 und 80cm messen. Der gemessene Wert kann mit einer Formel in die Distanz in Zentimetern umgerechnet werden:*
 
-Distanz =  4800/(Sensorwert - 20)
+Distanz =  4800 / (Sensorwert - 20)
 
 Informationen wie die Umrechnungsformeln der Sensoren gibt es immer in den Datenblättern der Hersteller.*
 
@@ -36,7 +36,7 @@ Baue den Aufbau zum Ultraschallsensor nach und erweitere den Sketch in den Grund
 
 ### Arduino-Sketch
 
-```
+``` c
 int Sender = 7;
 int Empfaenger = 9;
 int time = 0;
@@ -44,21 +44,21 @@ int distance = 0;
 ```
 int deklariert eine Integer-Variable. Integer Variablen können Werte von -32.768 bis 32.767 annehmen.
 
-```
-void setup(){
+``` c
+void setup() {
   pinMode(Sender, OUTPUT);
   pinMode(Empfaenger, INPUT);
 }
 
-void loop(){	
-digitalWrite(Sender, HIGH);
+void loop() {	
+  digitalWrite(Sender, HIGH);
   delayMicroseconds(10);
   digitalWrite(Sender, LOW);
 ```
 In diesem Abschnitt des Sketches wird das Ultraschall-Signal ausgesendet. Mit dem Befehl delayMicroseconds wird die Dauer des Impulses festgelegt.
-```
-  time =pulseIn(Empfaenger, HIGH);
-  distance=time /58;
+``` c
+  time = pulseIn(Empfaenger, HIGH);
+  distance = time / 58;
   delay(100);
 }
 ```
