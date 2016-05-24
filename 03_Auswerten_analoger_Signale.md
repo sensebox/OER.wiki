@@ -15,7 +15,7 @@ In dieser Station wirst du lernen einen analogen Sensor auszulesen und die Messw
 Der Photowiderstand (Abkürzung LDR, engl. für Light Dependent Resistor) ist ein analoger, lichtabhängiger Widerstand, der eine einfache Möglichkeit bietet die Helligkeit zu messen. Ist der Lichteinfall hoch, sinkt der Widerstandswert, ist er gering, steigt er. 
 In Abhängigkeit von den Lichtverhältnissen ändert sich der Widerstandswert des LDR und die Spannung fällt ab. Um diese Veränderung zu messen, benötigen wir den zweiten konstanten Widerstand zum Vergleich.
 
-Zum Auslesen des LDRs verwendet man den Befehl analogRead(). Der Befehl liest einen bestimmten analogen Pin aus. Der Arduino-Mikrokontroller hat einen 10 Bit Konverter, um analoge in digitale Signale umzuwandeln. Er wandelt Spannungswerte von 0 bis 5 Volt in ganzzahlige Werte von 0 bis 1023 um. Ein beispielhafter Befehl wäre also analogRead(A2), wenn ein analoger Sensor am analogen Eingang 2 angeschlossen ist.
+Zum Auslesen des LDRs verwendet man den Befehl analogRead(). Der Befehl liest einen bestimmten analogen Pin aus. Der Arduino-Mikrokontroller hat einen 10 Bit Konverter, um analoge in digitale Signale umzuwandeln. Er wandelt Spannungswerte von 0 bis 5 Volt in ganzzahlige Werte von 0 bis 1023 um. Ein beispielhafter Befehl wäre also `analogRead(A2)`, wenn ein analoger Sensor am analogen Eingang 2 angeschlossen ist.
 
 ##Aufbau
 
@@ -28,7 +28,7 @@ Baue die abgebildete Schaltung nach und benutze die Befehle analogRead( ) und Se
 
 ##Grundlagen
 Eine wichtige Kontrollstruktur beim Programmieren sind if-else-Bedingungen. Eine if-Abfrage prüft ob eine Bedingung wahr ist. Wenn sie wahr ist, wird der darauffolgende Block mit Anweisungen ausgeführt, ist sie falsch wird er übersprungen oder man definiert einen alternativen else-Block mit Anweisungen.
-``` c
+``` arduino
 if (Sensorwert < 100){
  //Block mit Anweisungen für wahr
 }
