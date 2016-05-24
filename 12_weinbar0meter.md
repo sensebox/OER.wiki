@@ -22,7 +22,7 @@ Baue die Schaltung wie folgt auf:
 ##Vorlage
 Der folgende Code reicht zum Auslesen des Lichtsensors (photocell). 
 
-``` c
+``` arduino
 /*
  * WeinbarOmeter
  */
@@ -64,13 +64,13 @@ Das Auslesen des Sensors sollte in der void loop() Funktion stattfinden.
 
 Um Dir Informationen aus deinem Programm (z.B. den Wert einer Variable) anzeigen zu lassen, verwendest du den Seriellen Monitor (Button rechts oben in der Arduino IDE).
 Um Ausgaben im Seriellen Monitor zu ermöglichen, musst du folgenden Befehl zur setup Funktion hinzufügen:
-``` c
+``` arduino
 Serial.begin(9600)
 ```
 Die Zahl 9600 steht dabei die Schrittgeschwindigkeit (auch Baudrate genannt).
 Zur Ausgabe der Informationen benutzt du in der loop-Funktion die Befehle
 
-``` c
+``` arduino
 Serial.print(Variable);
 Serial.println(Variable);	
 ```
