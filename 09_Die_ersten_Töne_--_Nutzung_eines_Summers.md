@@ -52,7 +52,7 @@ Für nähere Information zu Pulsweitenmodulation (PWM) kannst du [hier](http://w
 Diese Pins sind mit dem Zeichen ~ gekennzeichnet: Das sind unter anderem die Pins 4, 5, 6, 9, 10 und 11. Ein Summer setzt jede Pulsweite in einen spezifischen Ton um.
 Wir wollen unser Programm so schreiben, dass eine Note (Tonleiter: c, d, e, f, g, a, h, c) für eine Pulsweite steht.  Dazu benutzen wird das Konstrukt `#define` wie folgt:
 
-```
+``` c
 #define  h     4064    // 246 Hz     
 #define  c     3830    // 261 Hz 
 #define  d     3400    // 294 Hz
@@ -69,7 +69,7 @@ Wir wollen unser Programm so schreiben, dass eine Note (Tonleiter: c, d, e, f, g
 Nun benötigen wir einige Variablen um das spätere Abspielverhalten des Arduinos zu steuern.
 Die Werte könnt ihr für den Anfang so übernehmen.
 Wenn ihr später ein fertiges Programm habt, dann könnt ihr verschiedene Werte einsetzen und prüfen wie sich das auf die Melodie auswirkt:
-```
+``` c
 // Set overall tempo
 long tempo = 26000;
 // Set length of pause between notes
@@ -79,7 +79,7 @@ int rest_count = 50;
 ```
 Zusätzlich benötigen wir noch einige globale Variablen welche von den Abspielfunktionen intern genutzt werden, und definieren im `setup` unseren Ausgangs-Pin:
 
-```
+``` c
 // Initialize core variables
 int tone = 0;
 int beat = 0;
@@ -93,14 +93,14 @@ void setup() {
 
 Jetzt könne wir unsere Melodie in ein Array schreiben. Ein weiteres Array `beats` definiert, wie lange die entsprechende Note in `melody` gespielt werden soll:
 
-```
+``` c
 int melody[] = { g, e, R, R, R, e, f, g, E,  E,  C }; //example melody
 int beats[]  = { 8, 8, 8, 8, 8, 8, 8, 8, 16, 16, 32 };
 ```
 Natürlich dürft ihr hier später eure eigene Melodie einfügen. Dazu könnt ihr im Internet einmal die Noten eures Lieblingssongs suchen (siehe unten).
 
 Wir schreiben uns eine Hilfsmethode, welche genau einen Ton unserer Melodie abspielt. Dazu überprüft sie in der ersten `if`-Anweisung ob es sich um eine Note oder eine Pause handelt. Falls es sich um eine Note handelt, wird die Note in einer Schleife für `duration` Millisekunden gespielt:
-```
+``` c
 void playTone() {
   long elapsed_time = 0; 
   if (tone > 0) { // if this isn't a Rest beat
@@ -126,7 +126,7 @@ void playTone() {
 ```
 Nach dem wir jetzt einen Ton abspielen können, soll eine weitere Hilfsmethode die gesamte Melodie abspielen.
 Dazu geht eine `for`-Schleife unser Array `melody` durch und ruft für jeden Eintrag die Hilfsfunktion `playTone()` auf, die wir weiter oben definiert haben. Zusätzlich wird nach jeder Note eine kurze Pause eingefügt. 
-```
+``` c
 int MAX_COUNT = sizeof(melody) / 2; // number of tones
 
 void playMelody(){
@@ -145,7 +145,7 @@ void playMelody(){
 
 ```
 Es fehlt uns nur noch die Hauptschleife, welche den Ablauf des Programms steuert:
-```
+``` c
 void loop() {
   playMelody();
 }
