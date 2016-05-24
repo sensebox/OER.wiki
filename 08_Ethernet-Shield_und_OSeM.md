@@ -48,14 +48,14 @@ In dem Arduino-Sketch, den du nach der Registrierung erhalten hast, fehlt noch d
 
 Füge dazu die zugehörige Bibliothek zu dem Projekt hinzu, und erstelle eine Instanz `bmp` davon. Auf diesem Objekt werden alle Funktionen der Bibliothek aufgerufen:
 
-```c
+```arduino
 #include <BMP280.h>
 BMP280 bmp;
 ```
 
 In der `setup()`-Funktion muss der Sensor initialisiert werden. Verwende dazu die folgenden Zeilen:
 
-```c
+```arduino
 if (!bmp.begin()) Serial.println("BMP init failed!");
 bmp.setOversampling(4);
 ```
@@ -63,14 +63,14 @@ bmp.setOversampling(4);
 Nun muss der Sensor in der `loop()`-Funktion innerhalb der `if`-Abfrage ausgelesen werden. In den Variablen `temp` und `pressure` stehen dann jeweils die aktuellen Messwerte.
 Über die bereits vorhandene Funktion `postFloatValue()` wird ein Messwert zur OSeM geschickt.
 
-```c
+```arduino
 double temp, pressure;
 char bmpStatus = bmp.startMeasurment();
 
 // if an error occured on the sensor: stop
 if (bmpStatus == 0) {
-	Serial.println(bmp.getError());
-	return;
+  Serial.println(bmp.getError());
+  return;
 }
 
 delay(bmpStatus); // wait for duration of the measurement
