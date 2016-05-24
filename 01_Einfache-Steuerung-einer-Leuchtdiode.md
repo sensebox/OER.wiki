@@ -15,19 +15,19 @@ In dieser Station lernst du den Arduino Uno Mikrokontroller kennen und startest 
 ## Grundlagen
 Ein Arduino Programm (auch Sketch genannt) hat einen sehr einfachen Aufbau, der aus zwei Hauptbestandteilen besteht. Diese zwei benötigten Teile enthalten Blöcke von Anweisungen:
 
-```
+``` c
 void setup(){
-    //Anweisungen
-  }
-  void loop(){
-    //Anweisungen
-  }
+  //Anweisungen
+}
+void loop(){
+  //Anweisungen
+}
 ```
 Die setup-Funktion wird nur einmal beim Start des Programmes ausgeführt. In der loop-Funktion werden hingegen alle Anweisungen fortlaufend in einer endlosen Schleife wiederholt. Beide Funktionen sind zwingend notwendig um das Programm erfolgreich kompilieren und ausführen zu können.
 Mit einem doppelten Schrägstrich „//“ lassen sich Kommentare zum Programmcode hinzufügen. Es ist immer wichtig seinen Programmcode zu kommentieren, damit auch andere nachvollziehen können, was an einer bestimmten Stelle passiert.
 
 Beginnen wir mit einem Sketch, um eine LED zum Leuchten zu bringen:
-```
+``` c
 void setup() {
   pinMode(13, OUTPUT); // Deklariere den Port, an dem die LED            
                         // angeschlossen ist, als Ausgang
