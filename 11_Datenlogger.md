@@ -16,10 +16,10 @@ Um Daten auf SD-Karte zu speichern stellt das senseBox-Shield einen microSD-Kart
 ##Vorlage
 Die Folgende Code Vorlage beinhaltet alle Bestandteile um Daten auf SD-Karte zu speichern. Nun muss nur das Auslesen des Sensors in die Code-Vorlage integriert werden und schon können die Messwerte gespeichert und ausgelesen werden. 
 
-```
+``` c
 /*
   senseBox Datenlogger Vorlage
-Das Auslesen der jeweiligen Sensoren muss in der void loop() stattfinden und individuell angepasst werden
+  Das Auslesen der jeweiligen Sensoren muss in der void loop() stattfinden und individuell angepasst werden
 
 */
 
@@ -52,9 +52,9 @@ void loop() {
   //Auslesen der Sensoren und schreiben der Daten auf SD-Karte
   File dataFile = SD.open("datalog.txt", FILE_WRITE);
   
-    float Messwert = // auslesen des Sensors
-    dataFile.print(Messwert); //Speichern der Messwerte in der geöffneten Datei
-    dataFile.println(";"); //Trennzeichen für die .csv Datei
+  float Messwert = // auslesen des Sensors
+  dataFile.print(Messwert); //Speichern der Messwerte in der geöffneten Datei
+  dataFile.println(";"); //Trennzeichen für die .csv Datei
 
   
   // Wenn die Datei geöffnet ist
@@ -72,7 +72,7 @@ void loop() {
 Das Auslesen des Sensors sollte in der void loop () nach dem öffnen der Datei stattfinden. Die Informationen zum Auslesen der Sensoren finden sich in den Datenblättern und Beispielcodes der Hersteller und müssen individuell angepasst werden. Die jeweiligen Messwerte werden mit dem Befehl ```dataFile.print(Messwert); ``` in eine Zeile der CSV-Datei geschrieben. Der Zusatz ```ln``` erzeugt einen Zeilenumbruch. Über den Befehl ```delay(Mikrosekunden)``` kann das Mess- und Speicherintervall angepasst werden.
 
 Zur Veranschaulichung findest du unten einen Sketch, der den HDC100x ausliest und die Messwerte auf SD-Karte speichert.
-```
+``` c
 /*
   senseBox HDC100x Datenlogger
 Anschluss des HDC100x über I2C an den Arduino 
@@ -105,7 +105,7 @@ void setup() {
   }
   Serial.println("Karte erfolgreich initialisiert");
 
- mySensor.begin();
+  mySensor.begin();
 
 }
 
@@ -114,14 +114,14 @@ void loop() {
   //Auslesen der Sensoren und schreiben der Daten auf SD-Karte
   File dataFile = SD.open("datalog.txt", FILE_WRITE);
   
-    float Temp = mySensor.getTemp(); //Auslesen der Temperatur
-    dataFile.print(Temp); //Speichern der Temperatur
-    dataFile.print(";");
-    Serial.println(mySensor.getTemp()); //Anzeige der Temperatur im seriellen Monitor
-    float Humi = mySensor.getHumi();
-    dataFile.print(Humi);
-    dataFile.println(";");
-    Serial.println(mySensor.getHumi());
+  float Temp = mySensor.getTemp(); //Auslesen der Temperatur
+  dataFile.print(Temp); //Speichern der Temperatur
+  dataFile.print(";");
+  Serial.println(mySensor.getTemp()); //Anzeige der Temperatur im seriellen Monitor
+  float Humi = mySensor.getHumi();
+  dataFile.print(Humi);
+  dataFile.println(";");
+  Serial.println(mySensor.getHumi());
 
   
   // Wenn die Datei geöffnet ist
