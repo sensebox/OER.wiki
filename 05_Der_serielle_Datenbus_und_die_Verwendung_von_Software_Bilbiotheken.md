@@ -38,26 +38,26 @@ arduino-1.x.x/libraries/HDC100X/
 **
 Um alle zusätzlichen Funktionen der Bibliothek nutzen zu können, muss sie an oberster Stelle in eurem Programm mit der Direktive #include <name.h> eingebunden werden. In unserem Fall brauchen wir neben der HDC100X Bibliothek noch die Wire Bibliothek (Standarterweiterung für I2C Geräte), also steht in den ersten beiden Zeilen:
 
-```
+``` c
 #include <Wire.h>
 #include <HDC100X.h>        
 ```
 ***Hinweis:*** **Anders als bei regulären Befehlen, steht am Ende der include Direktive kein Semikolon.**
 In allen darauf folgenden Zeilen können nun die Funktionen der Bibliotheken genutzt werden. Als erstes muss eine Verbindung zur Sensoradresse angegeben werden. Bei diesem Sensor lautet die Adresse 0x43 (s. Datenblatt).
 
-```
+``` c
 HDC100X HDC(0x43);
 ```
 
 durch diesen Befehl hast du nun den Sensor HDC vom Typ HDC100X angelegt. Jetzt muss dieser Sensor in der Setup-Funktion wie folgt gestartet werden:
 
-```
+``` c
 HDC.begin(HDC100X_TEMP_HUMI, HDC100X_aufbau, HDC100X_14BIT, DISABLE);
 ```
 Die Argumente der begin-Funktion geben dabei an, dass Temperatur und Luftfeuchte gemessen werden, jeweils in einer Auflösung von 14 Bit, und dass das Heizelement des Sensors deaktiviert werden soll.
 Nachdem du den Sensor, wie oben beschrieben, initialisiert hast, kannst du zwei Befehle in der loop-Funktion nutzen, um einen Temperatur- bzw. Feuchtigkeitswert ausgeben zu lassen:
 
-```
+``` c
 HDC.getHumi();
 HDC.getTemp();
 ```
