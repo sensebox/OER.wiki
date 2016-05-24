@@ -57,8 +57,8 @@ digitalRead überprüft den aktuellen Status des Ports. Auch hier können wieder
 ##Aufgabe 1
 Lass Dir die folgenden Sätze im seriellen Monitor anzeigen:
 
-"Hallo Welt!"
-"SenseBox rocks!"
+`"Hallo Welt!"`
+`"SenseBox rocks!"`
 
 ##Aufgabe 2
 Nachdem du einen digitalen Port in Station 1 schon als OUTPUT benutzt hast, verwendest du ihn jetzt als INPUT. Baue also die abgebildete Schaltung nach und schreibe einen Sketch, um den Button auszulesen! Benutze die oben erklärten Befehle zum seriellen Monitor, zur Definition von Variablen und Auslesen von digitalen Ports.
