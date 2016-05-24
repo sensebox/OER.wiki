@@ -28,7 +28,7 @@ Zur manuellen Programmierung benutzt du dieses Mal nur die Wire Bibliothek. Am A
 ![Grundlagen_station_6](https://github.com/sensebox/OER/wiki/images_edu/Grundlagen_Station_6.png)
 
 Diese Register werden zur Konfiguration und Kommunikation benötigt:
-```
+``` c
 #include <Wire.h>
 #define I2C_ADDR 		(0x29)
 #define REG_CONTROL 	0x00
@@ -40,7 +40,7 @@ Diese Register werden zur Konfiguration und Kommunikation benötigt:
 
 In der Setup-Funktion soll nun eine Verbindung zu dem Sensor hergestellt werden und dem Kontrollregister der Befehl zum Hochfahren gegeben werden:
 
-```
+``` c
 Wire.begin();
 Wire.beginTransmission(I2C_ADDR);
 Wire.write(0x80 | REG_CONTROL);
@@ -50,7 +50,7 @@ Wire.endTransmission();
 
 Als nächstes legen wir eine Belichtungszeit von 400 ms fest:
 
-```
+``` c
 Wire.beginTransmission(I2C_ADDR);
 Wire.write(0x80 | REG_CONFIG);
 Wire.write(0x00); //400 ms
@@ -60,7 +60,7 @@ Wire.endTransmission();
 Um die Belichtungszeit zu verändern, kann man den entsprechenden Wert von 0x00 in 0x01 oder 0x02 ändern, um die Belichtungszeit auf 200 bzw. 100 ms im Konfigurationsregister des Sensors zu reduzieren.
 In der Loop-Funktion geben wir nun den Befehl zum Start der Messroutine und lassen uns vom Sensor die Daten senden, die für die Berechnung der Beleuchtungsstärke benötigt werden:
 
-```
+``` c
 Wire.beginTransmission(I2C_ADDR);
 Wire.write(0x80 | REG_DATALOW); 
 Wire.endTransmission();
@@ -71,7 +71,7 @@ uint16_t high = Wire.read();
 
 Falls der Sensor noch Daten sendet, sollten diese danach abgefangen werden, um Fehler im nächsten Durchgang zu vermeiden.
 
-```
+``` c
 while(Wire.available()){ 
 	Wire.read(); 
 }
@@ -81,7 +81,7 @@ while(Wire.available()){
 
 Zu guter Letzt nutzt du die ausgelesenen Datenbytes, um Beleuchtungsstärke in Lux auszurechnen. Im Datenblatt findet sich die dazu passende Formel:
 
-```
+``` c
 uint32_t lux; 
 lux = (high << 8) | (low << 0);
 lux = lux * 1; //Multiplikator für 400ms
