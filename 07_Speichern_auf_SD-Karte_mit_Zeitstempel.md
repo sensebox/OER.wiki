@@ -16,21 +16,21 @@ Diese Station soll dir alle Grundlagen vermitteln um deinen eigenen Datenlogger 
 Auf dem senseBox Shield befinden sich neben allerlei Anschlüssen eine Batteriehalterung und ein Kartenslot für eine microSD-Karte. Die Batterie ist an eine interne Uhr (Abkürzung RTC, engl. für Real Time Clock) angeschlossen und wird dazu benötigt, Messungen mit korrektem Zeitstempel auf in eine Datei auf der SD-Karte zu speichern.
 Um die RTC nutzen zu können, musst du die `RV-8523` Bibliothek herunterladen ([hier](https://github.com/sensebox/OER/raw/master/Libraries/senseBox_Libraries.zip) im zip-Bundle), und wie in Station 5 beschrieben in die Arduino IDE einbinden. Danach wird sie wie gehabt über die Direktive #include geladen und mit dem folgenden Aufruf angelegt:
 
-``` c
+``` arduino
 #include <RV8523.h> 
 RV8523 rtc;
 ```
 
 In der `setup()` Funktion muss bei ihrer ersten Nutzung einmal die Uhrzeit der RTC gesetzt, und dann gestartet werden:
 
-``` c
+``` arduino
 rtc.set(0, 0, 8, 20, 4, 2015); //08:00:00 20.04.2015 
 rtc.start();
 ```
 
 Die sechs Argumente der `set()` Funktion geben erst die Uhrzeit (Sekunden, Minuten, Stunden) und dann das Datum (Tag, Monat, Jahr) an. Uhrzeit und Datum kannst du danach mit den folgenden Befehlen auslesen:
 
-``` c
+``` arduino
 uint8_t sec, min, hour, day, month;
 uint16_t year;
 rtc.get(&sec, &min, &hour, &day, &month, &year);
@@ -43,7 +43,7 @@ Schreibe ein Programm, dass die Uhrzeit ausliest und im seriellen Monitor anzeig
 Im ersten Schritt musst du die Library für das senseBox-Shield einbinden und einen Pin definieren, der für die Datenverbindung benötigt wird. Auf dem senseBox Shield ist das der Pin 4.
 Auch die Datei, welche wir später auf die SD-Karte schreiben wird hier deklariert.
 
-``` c
+``` arduino
 #include <SD.h> 
 int chipSelect = 4;
 File dataFile;
@@ -51,13 +51,13 @@ File dataFile;
 
 In der setup-Funktion musst du dann die SD-Funktion über den Datenpin aktiveren:
 
-``` c
+``` arduino
 SD.begin(chipSelect);
 ```
 
 Auf dem so erzeugten dataFile, kannst du, ähnlich wie beim seriellen Monitor, die Funktion `print()` anwenden, um die Daten in die Datei zu schreiben. Wichtig dabei ist, dass vorher die Datei vorher geöffnet, und nach dem Schreibvorgang wieder geschlossen wird.
 
-``` c
+``` arduino
 dataFile = SD.open("Data.csv", FILE_WRITE);
 dataFile.print("senseBox rocks schools!");
 dataFile.close();
