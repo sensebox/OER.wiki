@@ -36,7 +36,7 @@ Baue den Aufbau zum Ultraschallsensor nach und erweitere den Sketch in den Grund
 
 ### Arduino-Sketch
 
-``` c
+``` arduino
 int Sender = 7;
 int Empfaenger = 9;
 int time = 0;
@@ -44,7 +44,7 @@ int distance = 0;
 ```
 int deklariert eine Integer-Variable. Integer Variablen können Werte von -32.768 bis 32.767 annehmen.
 
-``` c
+``` arduino
 void setup() {
   pinMode(Sender, OUTPUT);
   pinMode(Empfaenger, INPUT);
@@ -56,7 +56,7 @@ void loop() {
   digitalWrite(Sender, LOW);
 ```
 In diesem Abschnitt des Sketches wird das Ultraschall-Signal ausgesendet. Mit dem Befehl delayMicroseconds wird die Dauer des Impulses festgelegt.
-``` c
+``` arduino
   time = pulseIn(Empfaenger, HIGH);
   distance = time / 58;
   delay(100);
