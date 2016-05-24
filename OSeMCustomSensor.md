@@ -47,14 +47,14 @@ http://opensensemap.org:8000/SenseBoxID/SensorID
 
 Jede Messung wird einzelnd im Json Format über das value-Attribut an den Server gesendet. Nehmen wir an, wir wollen von unserer Station (ID 1234) einen Messwert des Thermometers (ID abcd) von 22,5 an den OSeM Server schicken, dann sähe die vollständige HTTP POST Operation folgendermaßen aus:
 
-```
+``` http
 POST /boxes/1234/abcd HTTP/1.1
 Host:opensensemap.org
 Content-Type: application/json 
 Connection: close 
 Content-Length: 14
 
-{“value“:22.5}
+{"value":22.5}
 ```
 Achtung: Ab Zeile 7 werden die Json-Daten gesendet. Der Zeilenumbruch (\n) in Zeile 6 ist notwendig um die Operation korrekt auszuführen. 
 
