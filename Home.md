@@ -12,6 +12,6 @@ Hier findest du alle wichtigen Information zur senseBox:home, senseBox:edu und z
 
 In unserer [Download Section](https://github.com/sensebox/oer/wiki/Downloads) findest du alle weiteren Dateien, wie Libraries und Datenblätter, zu den verschiedenen senseBoxen.
 
-Wir wünschen dir viel Spaß mit deiner senseBox. Falls etwas mal nicht funktionieren sollte schau doch mal in unserem [Troubleshooting](https://github.com/sensebox/oer/wiki/Troubleshooting) nach oder melde dich unter: sensebox.support@uni-muenster.de
+Wir wünschen dir viel Spaß mit deiner senseBox. Falls etwas mal nicht funktionieren sollte schau doch mal in unserem [Troubleshooting](https://github.com/sensebox/oer/wiki/Troubleshooting) nach oder melde dich unter: support@sensebox.de
 
 For english Information look here: [senseBox:wiki English](https://github.com/sensebox/OER_EN/wiki)
