@@ -1,6 +1,6 @@
 # OER
 
-Dieses Repository wurde ersetzt! Die entsprechenden Inhalte sind nun an den foglenden Orten zu finden:
+Dieses Wiki wurde ersetzt! Die entsprechenden Inhalte sind nun an den foglenden Orten zu finden:
 
 - Anleitungen / Dokumentation: [sensebox/books](https://github.com/sensebox/books)
   - [senseBox:edu](https://sensebox.github.io/books/edu/de/)
@@ -10,4 +10,3 @@ Dieses Repository wurde ersetzt! Die entsprechenden Inhalte sind nun an den fogl
   - [senseBox Libraries](https://github.com/sensebox/resources/tree/master/libraries) ([Direktlink zum ziparchiv](https://github.com/sensebox/resources/raw/master/libraries/senseBox_Libraries.zip))
   - [Code-Beispiele](https://github.com/sensebox/resources/tree/master/code)
   - [Datenblätter der Sensoren](https://github.com/sensebox/resources/tree/master/datasheets)
-
